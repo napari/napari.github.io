@@ -171,37 +171,37 @@ graph LR
 ```
 napari/
 ├─_qt/
+│ ├─qt_viewer.py
 │ ├─__init__.py
 │ ├─_qapp_model/
 │ │ ├─injection/
 │ │ │ ├─_qproviders.py
 │ │ │ └─_qprocessors.py
 │ │ └─qactions/
+│ │   ├─_layerlist_context.py
 │ │   ├─__init__.py
-│ │   ├─_debug.py
+│ │   ├─_toggle_action.py
+│ │   ├─_view.py
 │ │   ├─_file.py
+│ │   ├─_window.py
 │ │   ├─_layers_actions.py
 │ │   ├─_plugins.py
-│ │   ├─_view.py
-│ │   ├─_help.py
-│ │   ├─_window.py
-│ │   ├─_layerlist_context.py
-│ │   └─_toggle_action.py
-│ ├─qt_main_window.py
+│ │   ├─_debug.py
+│ │   └─_help.py
 │ ├─qthreading.py
 │ ├─widgets/
-│ │ ├─qt_viewer_tour.py
-│ │ ├─qt_tips.py
+│ │ ├─qt_command_palette.py
 │ │ ├─qt_viewer_buttons.py
 │ │ ├─qt_logger.py
-│ │ └─qt_command_palette.py
+│ │ ├─qt_viewer_tour.py
+│ │ └─qt_tips.py
 │ ├─dialogs/
-│ │ ├─preferences_dialog.py
-│ │ ├─qt_about.py
+│ │ ├─qt_modal.py
 │ │ ├─confirm_close_dialog.py
 │ │ ├─screenshot_dialog.py
-│ │ ├─qt_reader_dialog.py
-│ │ └─qt_modal.py
-│ └─qt_viewer.py
+│ │ ├─preferences_dialog.py
+│ │ ├─qt_about.py
+│ │ └─qt_reader_dialog.py
+│ └─qt_main_window.py
 └─viewer.py
 ```

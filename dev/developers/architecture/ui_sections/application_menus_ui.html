@@ -57,7 +57,7 @@
   <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
 <link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="../../../_static/documentation_options.js?v=5728b406"></script>
+    <script src="../../../_static/documentation_options.js?v=23f6da1c"></script>
     <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -1125,38 +1125,38 @@ window.runMermaid = runMermaid;</script>
 <h2>Source code directory layout (related to modules inside <code class="docutils literal notranslate"><span class="pre">napari</span></code>)<a class="headerlink" href="#source-code-directory-layout-related-to-modules-inside-napari" title="Link to this heading">#</a></h2>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span>napari/
 ├─_qt/
+│ ├─qt_viewer.py
 │ ├─__init__.py
 │ ├─_qapp_model/
 │ │ ├─injection/
 │ │ │ ├─_qproviders.py
 │ │ │ └─_qprocessors.py
 │ │ └─qactions/
+│ │   ├─_layerlist_context.py
 │ │   ├─__init__.py
-│ │   ├─_debug.py
+│ │   ├─_toggle_action.py
+│ │   ├─_view.py
 │ │   ├─_file.py
+│ │   ├─_window.py
 │ │   ├─_layers_actions.py
 │ │   ├─_plugins.py
-│ │   ├─_view.py
-│ │   ├─_help.py
-│ │   ├─_window.py
-│ │   ├─_layerlist_context.py
-│ │   └─_toggle_action.py
-│ ├─qt_main_window.py
+│ │   ├─_debug.py
+│ │   └─_help.py
 │ ├─qthreading.py
 │ ├─widgets/
-│ │ ├─qt_viewer_tour.py
-│ │ ├─qt_tips.py
+│ │ ├─qt_command_palette.py
 │ │ ├─qt_viewer_buttons.py
 │ │ ├─qt_logger.py
-│ │ └─qt_command_palette.py
+│ │ ├─qt_viewer_tour.py
+│ │ └─qt_tips.py
 │ ├─dialogs/
-│ │ ├─preferences_dialog.py
-│ │ ├─qt_about.py
+│ │ ├─qt_modal.py
 │ │ ├─confirm_close_dialog.py
 │ │ ├─screenshot_dialog.py
-│ │ ├─qt_reader_dialog.py
-│ │ └─qt_modal.py
-│ └─qt_viewer.py
+│ │ ├─preferences_dialog.py
+│ │ ├─qt_about.py
+│ │ └─qt_reader_dialog.py
+│ └─qt_main_window.py
 └─viewer.py
 </pre></div>
 </div>

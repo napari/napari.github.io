@@ -122,16 +122,16 @@ Download the model
     downloading data into /home/runner/work/docs/docs/.cache/napari-surface-texture-example
     Downloading...
     From: https://drive.google.com/uc?id=1yuPHWlLzowlfWzVMUg-mvAEe_Tmvpzy4
-    To: /home/runner/work/docs/docs/.cache/pooch/tmpy3n0sjg8
-      0%|          | 0.00/93.8M [00:00<?, ?B/s]      5%|▌         | 4.72M/93.8M [00:00<00:03, 27.4MB/s]     17%|█▋        | 15.7M/93.8M [00:00<00:01, 64.1MB/s]     25%|██▌       | 23.6M/93.8M [00:00<00:01, 66.6MB/s]     33%|███▎      | 30.9M/93.8M [00:00<00:00, 65.1MB/s]     50%|█████     | 47.2M/93.8M [00:00<00:00, 91.4MB/s]     60%|██████    | 56.6M/93.8M [00:00<00:00, 83.6MB/s]     70%|██████▉   | 65.5M/93.8M [00:00<00:00, 80.2MB/s]     83%|████████▎ | 77.6M/93.8M [00:00<00:00, 91.0MB/s]     93%|█████████▎| 87.0M/93.8M [00:01<00:00, 91.5MB/s]    100%|██████████| 93.8M/93.8M [00:01<00:00, 84.2MB/s]
+    To: /home/runner/work/docs/docs/.cache/pooch/tmpmucuo3jd
+      0%|          | 0.00/93.8M [00:00<?, ?B/s]      1%|          | 524k/93.8M [00:00<00:25, 3.66MB/s]      6%|▌         | 5.77M/93.8M [00:00<00:03, 27.6MB/s]     10%|█         | 9.44M/93.8M [00:00<00:04, 19.2MB/s]     16%|█▌        | 15.2M/93.8M [00:00<00:02, 26.4MB/s]     21%|██        | 19.4M/93.8M [00:00<00:02, 27.9MB/s]     27%|██▋       | 25.7M/93.8M [00:01<00:02, 27.7MB/s]     32%|███▏      | 29.9M/93.8M [00:01<00:02, 28.3MB/s]     39%|███▊      | 36.2M/93.8M [00:01<00:01, 32.3MB/s]     52%|█████▏    | 48.8M/93.8M [00:01<00:01, 40.1MB/s]     59%|█████▊    | 55.1M/93.8M [00:01<00:00, 42.0MB/s]     68%|██████▊   | 63.4M/93.8M [00:01<00:00, 47.5MB/s]     77%|███████▋  | 71.8M/93.8M [00:01<00:00, 46.2MB/s]     88%|████████▊ | 82.3M/93.8M [00:02<00:00, 50.8MB/s]    100%|██████████| 93.8M/93.8M [00:02<00:00, 42.2MB/s]
     Downloading...
     From: https://drive.google.com/uc?id=17tG44rMPWjAIoO_AlH9BaQkPY7GxxEN9
-    To: /home/runner/work/docs/docs/.cache/pooch/tmp8ym767sc
-      0%|          | 0.00/17.3M [00:00<?, ?B/s]     33%|███▎      | 5.77M/17.3M [00:00<00:00, 57.4MB/s]     67%|██████▋   | 11.5M/17.3M [00:00<00:00, 47.0MB/s]    100%|██████████| 17.3M/17.3M [00:00<00:00, 63.7MB/s]
+    To: /home/runner/work/docs/docs/.cache/pooch/tmpywj6oes5
+      0%|          | 0.00/17.3M [00:00<?, ?B/s]      3%|▎         | 524k/17.3M [00:00<00:05, 3.02MB/s]     21%|██        | 3.67M/17.3M [00:00<00:00, 15.7MB/s]     52%|█████▏    | 8.91M/17.3M [00:00<00:00, 21.7MB/s]     88%|████████▊ | 15.2M/17.3M [00:00<00:00, 23.9MB/s]    100%|██████████| 17.3M/17.3M [00:00<00:00, 23.9MB/s]
     Downloading...
     From: https://drive.google.com/uc?id=1l_hGxDg6JARAyFMgWXuoIZs49qKXBv01
-    To: /home/runner/work/docs/docs/.cache/pooch/tmpmwx2s3r7
-      0%|          | 0.00/120k [00:00<?, ?B/s]    100%|██████████| 120k/120k [00:00<00:00, 4.79MB/s]
+    To: /home/runner/work/docs/docs/.cache/pooch/tmprwkbmwie
+      0%|          | 0.00/120k [00:00<?, ?B/s]    100%|██████████| 120k/120k [00:00<00:00, 1.32MB/s]
 
 
 
@@ -285,7 +285,7 @@ sphinx_gallery_thumbnail_number = 2
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 23.500 seconds)
+   **Total running time of the script:** (0 minutes 24.634 seconds)
 
 
 .. _sphx_glr_download_gallery_surface_multi_texture.py:

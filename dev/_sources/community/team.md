@@ -23,6 +23,8 @@ members in various roles supported by grants. They are listed below under the
   [@carlosmariorr](https://github.com/carlosmariorr)
 - [Carol Willing](https://github.com/napari/napari/commits?author=willingc) -
   [@willingc](https://github.com/willingc)
+- [Caroline Malin-Mayor](https://github.com/napari/napari/commits?author=cmalinmayor) -
+  [@cmalinmayor](https://github.com/cmalinmayor)
 - [Draga Doncila Pop](https://github.com/napari/napari/commits?author=DragaDoncila) -
   [@DragaDoncila](https://github.com/DragaDoncila)
 - [Grzegorz Bokota](https://github.com/napari/napari/commits?author=Czaki) -

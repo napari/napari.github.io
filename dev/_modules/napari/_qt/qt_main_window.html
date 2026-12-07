@@ -45,7 +45,7 @@
   <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
 <link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="../../../_static/documentation_options.js?v=9a7656e8"></script>
+    <script src="../../../_static/documentation_options.js?v=8284f20a"></script>
     <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -923,6 +923,7 @@ window.runMermaid = runMermaid;</script>
     <span class="kn">from</span><span class="w"> </span><span class="nn">qtpy.QtGui</span><span class="w"> </span><span class="kn">import</span> <span class="n">QHideEvent</span><span class="p">,</span> <span class="n">QImage</span><span class="p">,</span> <span class="n">QShowEvent</span>
 
     <span class="kn">from</span><span class="w"> </span><span class="nn">napari._qt.widgets.qt_viewer_tour</span><span class="w"> </span><span class="kn">import</span> <span class="n">GuidedTour</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">napari.types</span><span class="w"> </span><span class="kn">import</span> <span class="n">ScreenshotArray</span>
     <span class="kn">from</span><span class="w"> </span><span class="nn">napari.viewer</span><span class="w"> </span><span class="kn">import</span> <span class="n">Viewer</span>
 
 <span class="n">_sentinel</span> <span class="o">=</span> <span class="nb">object</span><span class="p">()</span>
@@ -959,6 +960,7 @@ window.runMermaid = runMermaid;</script>
         <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="n">parent</span><span class="p">)</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_ev</span> <span class="o">=</span> <span class="kc">None</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_window</span> <span class="o">=</span> <span class="n">window</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_viewer</span> <span class="o">=</span> <span class="n">viewer</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_plugin_manager_dialog</span> <span class="o">=</span> <span class="kc">None</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_qt_viewer</span><span class="p">:</span> <span class="n">QtViewer</span> <span class="o">=</span> <span class="n">QtViewer</span><span class="p">(</span>
             <span class="n">viewer</span><span class="p">,</span> <span class="n">show_welcome_screen</span><span class="o">=</span><span class="n">show_welcome_screen</span>
@@ -1100,9 +1102,9 @@ window.runMermaid = runMermaid;</script>
         <span class="k">return</span> <span class="bp">cls</span><span class="o">.</span><span class="n">_instances</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="k">if</span> <span class="bp">cls</span><span class="o">.</span><span class="n">_instances</span> <span class="k">else</span> <span class="kc">None</span>
 
     <span class="nd">@classmethod</span>
-    <span class="k">def</span><span class="w"> </span><span class="nf">current_viewer</span><span class="p">(</span><span class="bp">cls</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">current_viewer</span><span class="p">(</span><span class="bp">cls</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Viewer</span> <span class="o">|</span> <span class="kc">None</span><span class="p">:</span>
         <span class="n">window</span> <span class="o">=</span> <span class="bp">cls</span><span class="o">.</span><span class="n">current</span><span class="p">()</span>
-        <span class="k">return</span> <span class="n">window</span><span class="o">.</span><span class="n">_qt_viewer</span><span class="o">.</span><span class="n">viewer</span> <span class="k">if</span> <span class="n">window</span> <span class="k">else</span> <span class="kc">None</span>
+        <span class="k">return</span> <span class="n">window</span><span class="o">.</span><span class="n">_viewer</span> <span class="k">if</span> <span class="n">window</span> <span class="k">else</span> <span class="kc">None</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">event</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">e</span><span class="p">:</span> <span class="n">QEvent</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
         <span class="k">if</span> <span class="p">(</span>
@@ -2619,7 +2621,7 @@ window.runMermaid = runMermaid;</script>
         <span class="n">path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
         <span class="n">scale</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mi">1</span><span class="p">,</span>
         <span class="n">flash</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
-    <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScreenshotArray</span><span class="p">:</span>
 <span class="w">        </span><span class="sd">"""Export an image of the full extent of the displayed layer data.</span>
 
 <span class="sd">        This function finds a tight boundary around the data, resets the view</span>
@@ -2653,9 +2655,9 @@ window.runMermaid = runMermaid;</script>
     <span class="k">def</span><span class="w"> </span><span class="nf">export_rois</span><span class="p">(</span>
         <span class="bp">self</span><span class="p">,</span>
         <span class="n">rois</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">],</span>
-        <span class="n">paths</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">paths</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
         <span class="n">scale</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.0</span><span class="p">,</span>
-    <span class="p">):</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">ScreenshotArray</span><span class="p">]:</span>
 <span class="w">        </span><span class="sd">"""Export the given rectangular rois to specified file paths.</span>
 
 <span class="sd">        For each shape, moves the camera to the center of the shape</span>
@@ -2666,10 +2668,10 @@ window.runMermaid = runMermaid;</script>
 
 <span class="sd">        Parameters</span>
 <span class="sd">        ----------</span>
-<span class="sd">        rois: list[np.ndarray]</span>
+<span class="sd">        rois: list of np.ndarray</span>
 <span class="sd">            A list of arrays  with each being of shape (4, 2) representing</span>
 <span class="sd">            a rectangular roi.</span>
-<span class="sd">        paths: str, Path, list[str, Path], optional</span>
+<span class="sd">        paths: str, Path, sequence of str or Path, optional</span>
 <span class="sd">            Where to save the rois. If a string or a Path, a directory will</span>
 <span class="sd">            be created if it does not exist yet and screenshots will be</span>
 <span class="sd">            saved with filename `roi_{n}.png` where n is the nth roi. If</span>

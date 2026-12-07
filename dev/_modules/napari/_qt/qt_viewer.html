@@ -45,7 +45,7 @@
   <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
 <link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="../../../_static/documentation_options.js?v=9a7656e8"></script>
+    <script src="../../../_static/documentation_options.js?v=8284f20a"></script>
     <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -903,6 +903,7 @@ window.runMermaid = runMermaid;</script>
     <span class="kn">from</span><span class="w"> </span><span class="nn">napari._qt.layer_controls</span><span class="w"> </span><span class="kn">import</span> <span class="n">QtLayerControlsContainer</span>
     <span class="kn">from</span><span class="w"> </span><span class="nn">napari._vispy.layers.base</span><span class="w"> </span><span class="kn">import</span> <span class="n">VispyBaseLayer</span>
     <span class="kn">from</span><span class="w"> </span><span class="nn">napari.components</span><span class="w"> </span><span class="kn">import</span> <span class="n">ViewerModel</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">napari.types</span><span class="w"> </span><span class="kn">import</span> <span class="n">ScreenshotArray</span>
     <span class="kn">from</span><span class="w"> </span><span class="nn">napari.utils.events</span><span class="w"> </span><span class="kn">import</span> <span class="n">Event</span>
 
 <span class="n">_LayerTypeName</span> <span class="o">=</span> <span class="n">Literal</span><span class="p">[</span>
@@ -2299,9 +2300,9 @@ window.runMermaid = runMermaid;</script>
     <span class="k">def</span><span class="w"> </span><span class="nf">export_rois</span><span class="p">(</span>
         <span class="bp">self</span><span class="p">,</span>
         <span class="n">rois</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">],</span>
-        <span class="n">paths</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span> <span class="o">|</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">paths</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span> <span class="o">|</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
         <span class="n">scale</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">1.0</span><span class="p">,</span>
-    <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">]:</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="n">ScreenshotArray</span><span class="p">]:</span>
 <span class="w">        </span><span class="sd">"""Export the given rectangular rois to specified file paths.</span>
 
 <span class="sd">        For each shape, moves the camera to the center of the shape</span>
@@ -2312,10 +2313,10 @@ window.runMermaid = runMermaid;</script>
 
 <span class="sd">        Parameters</span>
 <span class="sd">        ----------</span>
-<span class="sd">        rois: list[np.ndarray]</span>
+<span class="sd">        rois: list of np.ndarray</span>
 <span class="sd">            A list of arrays  with each being of shape (4, 2) representing</span>
 <span class="sd">            a rectangular roi.</span>
-<span class="sd">        paths: str, Path, list[str, Path], optional</span>
+<span class="sd">        paths: str, Path, sequence of str or Path, optional</span>
 <span class="sd">            Where to save the rois. If a string or a Path, a directory will</span>
 <span class="sd">            be created if it does not exist yet and screenshots will be</span>
 <span class="sd">            saved with filename `roi_{n}.png` where n is the nth roi. If</span>
@@ -2341,7 +2342,7 @@ window.runMermaid = runMermaid;</script>
             <span class="p">)</span>
         <span class="k">if</span> <span class="p">(</span>
             <span class="n">paths</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span>
-            <span class="ow">and</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">paths</span><span class="p">,</span> <span class="nb">list</span><span class="p">)</span>
+            <span class="ow">and</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">paths</span><span class="p">,</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">Path</span><span class="p">)</span>
             <span class="ow">and</span> <span class="nb">len</span><span class="p">(</span><span class="n">paths</span><span class="p">)</span> <span class="o">!=</span> <span class="nb">len</span><span class="p">(</span><span class="n">rois</span><span class="p">)</span>
         <span class="p">):</span>
             <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
@@ -2393,7 +2394,7 @@ window.runMermaid = runMermaid;</script>
         <span class="n">path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
         <span class="n">scale</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mi">1</span><span class="p">,</span>
         <span class="n">flash</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>
-    <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">ScreenshotArray</span><span class="p">:</span>
 <span class="w">        </span><span class="sd">"""Export an image of the full extent of the displayed layer data.</span>
 
 <span class="sd">        This function finds a tight boundary around the data, resets the view</span>

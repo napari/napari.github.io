@@ -55,7 +55,7 @@
   <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
 <link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="../_static/documentation_options.js?v=9a7656e8"></script>
+    <script src="../_static/documentation_options.js?v=8284f20a"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -627,7 +627,7 @@
 <h1>napari.utils.transforms.ScaleTranslate<a class="headerlink" href="#napari-utils-transforms-scaletranslate" title="Link to this heading">#</a></h1>
 <dl class="py class">
 <dt class="sig sig-object py" id="napari.utils.transforms.ScaleTranslate">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">napari.utils.transforms.</span></span><span class="sig-name descname"><span class="pre">ScaleTranslate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">scale</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">(1.0,)</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">translate</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">(0.0,)</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/napari/utils/transforms/transforms.html#ScaleTranslate"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#napari.utils.transforms.ScaleTranslate" title="Link to this definition">#</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">napari.utils.transforms.</span></span><span class="sig-name descname"><span class="pre">ScaleTranslate</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">scale</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Vector1D</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">(1.0,)</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">translate</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Vector1D</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">(0.0,)</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference external" href="https://docs.python.org/3/builtins/stdtypes.html#str" title="(in Python v3.15)"><span class="pre">str</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference external" href="https://docs.python.org/3/builtins/constants.html#None" title="(in Python v3.15)"><span class="pre">None</span></a></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/napari/utils/transforms/transforms.html#ScaleTranslate"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#napari.utils.transforms.ScaleTranslate" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference internal" href="napari.utils.transforms.Transform.html#napari.utils.transforms.Transform" title="napari.utils.transforms.transforms.Transform"><code class="xref py py-class docutils literal notranslate"><span class="pre">Transform</span></code></a></p>
 <p>n-dimensional scale and translation (shift) class.</p>
 <p>Scaling is always applied before translation.</p>
@@ -650,7 +650,7 @@ translation.</p></li>
 <p class="rubric">Methods</p>
 <div class="pst-scrollable-table-container"><table class="autosummary longtable table">
 <tbody>
-<tr class="row-odd"><td><p><a class="reference internal" href="#napari.utils.transforms.ScaleTranslate.compose" title="napari.utils.transforms.ScaleTranslate.compose"><code class="xref py py-obj docutils literal notranslate"><span class="pre">compose</span></code></a>(transform)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#napari.utils.transforms.ScaleTranslate.compose" title="napari.utils.transforms.ScaleTranslate.compose"><code class="xref py py-obj docutils literal notranslate"><span class="pre">compose</span></code></a>(...)</p></td>
 <td><p>Return the composite of this transform and the provided one.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="#napari.utils.transforms.ScaleTranslate.expand_dims" title="napari.utils.transforms.ScaleTranslate.expand_dims"><code class="xref py py-obj docutils literal notranslate"><span class="pre">expand_dims</span></code></a>(axes)</p></td>
@@ -677,7 +677,9 @@ translation.</p></li>
 <p class="rubric">Details</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="napari.utils.transforms.ScaleTranslate.compose">
-<span class="sig-name descname"><span class="pre">compose</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">transform</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="napari.utils.transforms.Transform.html#napari.utils.transforms.Transform" title="napari.utils.transforms.transforms.Transform"><span class="pre">Transform</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="napari.utils.transforms.Transform.html#napari.utils.transforms.Transform" title="napari.utils.transforms.transforms.Transform"><span class="pre">Transform</span></a></span></span><a class="reference internal" href="../_modules/napari/utils/transforms/transforms.html#ScaleTranslate.compose"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#napari.utils.transforms.ScaleTranslate.compose" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">compose</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">transform</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#napari.utils.transforms.ScaleTranslate" title="napari.utils.transforms.transforms.ScaleTranslate"><span class="pre">ScaleTranslate</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#napari.utils.transforms.ScaleTranslate" title="napari.utils.transforms.transforms.ScaleTranslate"><span class="pre">ScaleTranslate</span></a></span></span><a class="reference internal" href="../_modules/napari/utils/transforms/transforms.html#ScaleTranslate.compose"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#napari.utils.transforms.ScaleTranslate.compose" title="Link to this definition">#</a></dt>
+<dt class="sig sig-object py">
+<span class="sig-name descname"><span class="pre">compose</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">transform</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="napari.utils.transforms.Transform.html#napari.utils.transforms.Transform" title="napari.utils.transforms.transforms.Transform"><span class="pre">Transform</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="napari.utils.transforms.TransformChain.html#napari.utils.transforms.TransformChain" title="napari.utils.transforms.transforms.TransformChain"><span class="pre">TransformChain</span></a></span></span></dt>
 <dd><p>Return the composite of this transform and the provided one.</p>
 </dd></dl>
 
@@ -695,7 +697,7 @@ expand_dims to be like an inverse to the set_slice method.</p>
 <dd class="field-even"><p>Resulting transform.</p>
 </dd>
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
-<dd class="field-odd"><p><a class="reference internal" href="napari.utils.transforms.Transform.html#napari.utils.transforms.Transform" title="napari.utils.transforms.Transform">Transform</a></p>
+<dd class="field-odd"><p><a class="reference internal" href="#napari.utils.transforms.ScaleTranslate" title="napari.utils.transforms.ScaleTranslate">ScaleTranslate</a></p>
 </dd>
 </dl>
 </dd></dl>
@@ -718,7 +720,7 @@ expand_dims to be like an inverse to the set_slice method.</p>
 <dd class="field-even"><p>Resulting transform.</p>
 </dd>
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
-<dd class="field-odd"><p><a class="reference internal" href="napari.utils.transforms.Transform.html#napari.utils.transforms.Transform" title="napari.utils.transforms.Transform">Transform</a></p>
+<dd class="field-odd"><p><a class="reference internal" href="#napari.utils.transforms.ScaleTranslate" title="napari.utils.transforms.ScaleTranslate">ScaleTranslate</a></p>
 </dd>
 </dl>
 </dd></dl>

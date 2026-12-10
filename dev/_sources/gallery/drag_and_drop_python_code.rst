@@ -34,7 +34,7 @@ To use this example, open napari and drag this file into the viewer.
  .. code-block:: none
 
 
-    <napari._qt.widgets.qt_viewer_dock_widget.QtViewerDockWidget object at 0x7ca7a153e350>
+    <napari._qt.widgets.qt_viewer_dock_widget.QtViewerDockWidget object at 0x7e1d61c6e3f0>
 
 
 

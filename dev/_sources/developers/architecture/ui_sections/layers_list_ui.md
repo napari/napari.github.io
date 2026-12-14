@@ -42,7 +42,7 @@ graph LR
 	napari._qt.containers._layer_delegate --> napari._qt.containers._base_item_model
 	napari._qt.containers._layer_delegate --> napari._qt.containers.qt_layer_model
 	napari._qt.containers._layer_delegate --> napari._qt.qt_resources
-	napari._qt.containers._layer_delegate --> napari.components.layerlist
+	napari._qt.containers._layer_delegate --> napari.layers
 	click napari._qt.containers._layer_delegate "https://github.com/napari/napari/tree/main/src/napari/_qt/containers/_layer_delegate.py" _blank
 	napari._qt.containers.qt_layer_list(napari._qt.containers.qt_layer_list)
 	napari._qt.containers.qt_layer_list --> napari._qt._qapp_model

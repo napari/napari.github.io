@@ -45,7 +45,7 @@
   <link rel="preload" as="script" href="../../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
 <link rel="preload" as="script" href="../../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="../../../../_static/documentation_options.js?v=5703d236"></script>
+    <script src="../../../../_static/documentation_options.js?v=ec408575"></script>
     <script src="../../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../../../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -1110,6 +1110,15 @@ window.runMermaid = runMermaid;</script>
         <span class="c1"># us to use `validate_all = True`</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_reset_event_source</span><span class="p">()</span>
 
+    <span class="k">def</span><span class="w"> </span><span class="nf">_get_field_attribute_value</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Any</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Get a field or property value without triggering deprecation warnings."""</span>
+        <span class="n">prop</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">__properties__</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">prop</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">prop</span><span class="o">.</span><span class="n">fget</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="c1"># calling the getter directly bypasses property.__get__ and any</span>
+            <span class="c1"># deprecation warning it would emit for deprecated getters</span>
+            <span class="k">return</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">prop</span><span class="o">.</span><span class="n">fget</span><span class="p">,</span> <span class="s1">'__wrapped__'</span><span class="p">,</span> <span class="n">prop</span><span class="o">.</span><span class="n">fget</span><span class="p">)(</span><span class="bp">self</span><span class="p">)</span>
+        <span class="k">return</span> <span class="nb">getattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="nb">object</span><span class="p">())</span>
+
     <span class="k">def</span><span class="w"> </span><span class="nf">_super_setattr_</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">value</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
         <span class="c1"># pydantic will raise a ValueError if extra fields are not allowed</span>
         <span class="c1"># so we first check to see if this field is a property</span>
@@ -1129,7 +1138,7 @@ window.runMermaid = runMermaid;</script>
 
 <span class="sd">        Returns True if data changed, else False. Return current value.</span>
 <span class="sd">        """</span>
-        <span class="n">new_value</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="nb">object</span><span class="p">())</span>
+        <span class="n">new_value</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_get_field_attribute_value</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
         <span class="c1"># Equal-valued children still have distinct event emitters, so replacing</span>
         <span class="c1"># one must notify listeners without changing model value equality.</span>
         <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">new_value</span><span class="p">,</span> <span class="n">EventedModel</span><span class="p">)</span> <span class="ow">or</span> <span class="nb">isinstance</span><span class="p">(</span>
@@ -1236,11 +1245,11 @@ window.runMermaid = runMermaid;</script>
         <span class="p">]</span>
 
         <span class="k">if</span> <span class="n">name</span> <span class="ow">not</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_changes_queue</span><span class="p">:</span>
-            <span class="bp">self</span><span class="o">.</span><span class="n">_changes_queue</span><span class="p">[</span><span class="n">name</span><span class="p">]</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="nb">object</span><span class="p">())</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">_changes_queue</span><span class="p">[</span><span class="n">name</span><span class="p">]</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_get_field_attribute_value</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
 
         <span class="k">for</span> <span class="n">dep</span> <span class="ow">in</span> <span class="n">dep_with_callbacks</span><span class="p">:</span>
             <span class="k">if</span> <span class="n">dep</span> <span class="ow">not</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_changes_queue</span><span class="p">:</span>
-                <span class="bp">self</span><span class="o">.</span><span class="n">_changes_queue</span><span class="p">[</span><span class="n">dep</span><span class="p">]</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">dep</span><span class="p">,</span> <span class="nb">object</span><span class="p">())</span>
+                <span class="bp">self</span><span class="o">.</span><span class="n">_changes_queue</span><span class="p">[</span><span class="n">dep</span><span class="p">]</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_get_field_attribute_value</span><span class="p">(</span><span class="n">dep</span><span class="p">)</span>
 
         <span class="c1"># set value using original setter</span>
         <span class="k">with</span> <span class="nb">getattr</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">events</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span><span class="o">.</span><span class="n">blocker</span><span class="p">():</span>

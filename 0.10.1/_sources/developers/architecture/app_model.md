@@ -122,7 +122,9 @@ when executing the above code:
 ValueError: Command 'napari:layer:split_rgb' already registered
 ```
 
-This is because command id's may currently only be registered once, and associated with a single callback (and napari's internal app already used the `CommandId.LAYER_SPLIT_RGB` id).
+This is because command ids may currently only be registered once, and
+associated with a single callback (and napari's internal app already used the
+`CommandId.LAYER_SPLIT_RGB` id).
 ````
 
 (app-model-actions-napari)=

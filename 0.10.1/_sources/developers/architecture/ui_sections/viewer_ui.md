@@ -4,7 +4,14 @@
 graph LR
 	accTitle: Dependencies between modules in the napari Viewer UI section
 	accDescr: Diagram showing the dependencies between the modules involved in the definition of the napari Viewer UI section
+	napari._qt._qapp_model.injection(napari._qt._qapp_model.injection)
+	click napari._qt._qapp_model.injection "https://github.com/napari/napari/tree/main/src/napari/_qt/_qapp_model/injection/__init__.py" _blank
+	napari._qt._qapp_model.injection._qprocessors(napari._qt._qapp_model.injection._qprocessors)
+	napari._qt._qapp_model.injection._qprocessors --> napari.layers
+	click napari._qt._qapp_model.injection._qprocessors "https://github.com/napari/napari/tree/main/src/napari/_qt/_qapp_model/injection/_qprocessors.py" _blank
 	napari._qt._qapp_model.qactions(napari._qt._qapp_model.qactions)
+	napari._qt._qapp_model.qactions --> napari._qt._qapp_model.injection
+	napari._qt._qapp_model.qactions --> napari._qt._qapp_model.injection._qprocessors
 	napari._qt._qapp_model.qactions --> napari._qt._qapp_model.qactions._debug
 	napari._qt._qapp_model.qactions --> napari._qt.qt_main_window
 	napari._qt._qapp_model.qactions --> napari._qt.qt_viewer
@@ -44,6 +51,11 @@ graph LR
 	napari._qt.qt_viewer --> napari.components.layerlist
 	napari._qt.qt_viewer --> napari.layers
 	click napari._qt.qt_viewer "https://github.com/napari/napari/tree/main/src/napari/_qt/qt_viewer.py" _blank
+	napari._qt.qthreading(napari._qt.qthreading)
+	napari._qt.qthreading --> napari._qt._qapp_model.injection
+	napari._qt.qthreading --> napari._qt._qapp_model.injection._qprocessors
+	napari._qt.qthreading --> napari.layers
+	click napari._qt.qthreading "https://github.com/napari/napari/tree/main/src/napari/_qt/qthreading.py" _blank
 	napari._qt.threads(napari._qt.threads)
 	click napari._qt.threads "https://github.com/napari/napari/tree/main/src/napari/_qt/threads/__init__.py" _blank
 	napari._qt.threads.status_checker(napari._qt.threads.status_checker)
@@ -153,9 +165,14 @@ graph LR
 	napari.layers(napari.layers)
 	click napari.layers "https://github.com/napari/napari/tree/main/src/napari/layers/__init__.py" _blank
 	subgraph module.napari._qt._qapp_model[napari._qt._qapp_model]
+		 napari._qt._qapp_model.injection
 		 napari._qt._qapp_model.qactions
 	end
 	class module.napari._qt._qapp_model subgraphs
+	subgraph module.napari._qt._qapp_model.injection[napari._qt._qapp_model.injection]
+		 napari._qt._qapp_model.injection._qprocessors
+	end
+	class module.napari._qt._qapp_model.injection subgraphs
 	subgraph module.napari._qt._qapp_model.qactions[napari._qt._qapp_model.qactions]
 		 napari._qt._qapp_model.qactions._debug
 	end
@@ -166,6 +183,7 @@ graph LR
 		 napari._qt.layer_controls
 		 napari._qt.qt_main_window
 		 napari._qt.qt_viewer
+		 napari._qt.qthreading
 		 napari._qt.threads
 		 napari._qt.utils
 	end
@@ -222,11 +240,15 @@ napari/
 │ ├─layer_controls/
 │ │ └─__init__.py
 │ ├─_qapp_model/
+│ │ ├─injection/
+│ │ │ ├─__init__.py
+│ │ │ └─_qprocessors.py
 │ │ └─qactions/
 │ │   ├─__init__.py
 │ │   └─_debug.py
 │ ├─qt_main_window.py
 │ ├─utils.py
+│ ├─qthreading.py
 │ ├─containers/
 │ │ └─__init__.py
 │ ├─widgets/

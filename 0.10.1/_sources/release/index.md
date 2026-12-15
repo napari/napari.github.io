@@ -4,14 +4,14 @@
 
 Each section shows the highlights from recent releases. Click on the version links to view the complete release notes.
 
-*Last updated: November 23, 2026*
+*Last updated: December 15, 2026*
 
 
 ## Recent Releases (Last 3 Months)
 
 Latest features and improvements:
 
-````{dropdown} napari 0.10.1 (November 2026)
+````{dropdown} napari 0.10.1 (December 2026)
 :open:
 
 This is a maintenance-focused release: it has few new features, but contains a ton of performance and maintenance work that will enhance both working _with_ napari and _on_ napari! And of course, tons of bug fixes :)
@@ -493,6 +493,11 @@ WCAG-compliant theme? Try out the new WCAG table in
 
 ````
 
+
+
+
+## Releases from 6-12 Months Ago
+
 ````{dropdown} napari 0.7.1 (June 2026)
 :open:
 
@@ -544,11 +549,6 @@ In the future we plan to expand this feature to prevent not only deletion but al
 [View full release notes →](release_0_7_1)
 
 ````
-
-
-
-
-## Releases from 6-12 Months Ago
 
 ````{dropdown} napari 0.7.0 (March 2026)
 :open:

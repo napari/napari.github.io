@@ -64,7 +64,8 @@ from napari.settings import get_settings
 get_settings().application.ipy_interactive = False
 ```
 
-... but then you will have to start the program yourself as described [below](#in-a-script).
+... but then you will have to start the program yourself as described
+[below](#in-a-script).
 ````
 
 ### In a script

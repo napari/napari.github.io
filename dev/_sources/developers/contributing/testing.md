@@ -429,8 +429,8 @@ function:
 def test_something(qtbot):
     ...
 ```
-or by using pytest's `usefixtures`, which avoids adding an unused argument to your
-test function:
+or by using pytest's `usefixtures`, which avoids adding an unused argument to
+your test function:
 
 ```python
 @pytest.mark.usefixtures('qtbot')

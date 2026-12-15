@@ -560,7 +560,7 @@ or
 ```bash
 pixi run docs-live
 ```
-Note that this will still execute the `docs` repository notebook code cells, 
+Note that this will still execute the `docs` repository notebook code cells,
 resulting in napari windows popping up repeatedly.
 
 or for quick docs-only iteration:
@@ -570,9 +570,10 @@ pixi run slimfast-live
 ```
 These will not build any of the external content (such as the gallery) and will
 not execute code cells. `slimfast` will run the build in parallel, which can be
-significantly faster on multi-core machines (under a minute), while `slimfast-live`
-will open a browser preview and auto-rebuild any pages you edit. 
-The first run will be a full build of that target; subsequent rebuilds only process changed files.
+significantly faster on multi-core machines (under a minute), while
+`slimfast-live` will open a browser preview and auto-rebuild any pages you
+edit. The first run will be a full build of that target; subsequent rebuilds
+only process changed files.
 ````
 
 ##### Additional utilities
@@ -767,7 +768,7 @@ repository, but otherwise want a full build, then you can use:
 ```bash
 make html-noplot-live
 ```
-The first run will be a full build (without the gallery) so a number of napari 
+The first run will be a full build (without the gallery) so a number of napari
 instances will pop up, but then when re-building on save only edited files will
 be rebuilt.
 
@@ -775,7 +776,8 @@ For faster reloads, you can try:
 ```bash
 make html-live SPHINXOPTS="-j4"
 ```
-Note: using `-j4` will parallelize the build over 4 cores and can result in crashes.
+Note: using `-j4` will parallelize the build over 4 cores and can result in
+crashes.
 
 ````
 
@@ -792,20 +794,23 @@ mode, which will prevent napari windows from popping up during the build.
    make docs-xvfb
    ```
 
-   This will prevent all but the first napari window from being shown during the docs
-   build.
+   This will prevent all but the first napari window from being shown during
+   the docs build.
 
-2. If you are using **Wayland** as your display server, and you have `xwfb-run` installed
-   on your system (part of the [xwayland-run utilities](https://gitlab.freedesktop.org/ofourdan/xwayland-run),
+2. If you are using **Wayland** as your display server, and you have `xwfb-run`
+   installed on your system (part of the
+   [xwayland-run utilities](https://gitlab.freedesktop.org/ofourdan/xwayland-run),
    you can use the `docs-xwfb` command:
 
    ```bash
    make docs-xwfb
    ```
 
-   Note that you may have to install the `xwayland-run` package manually so that it
-   uses the correct Python environment you are using to build the docs. You can do that
-   by cloning the sources from [the xwayland-run GitLab repository](https://gitlab.freedesktop.org/ofourdan/xwayland-run) and running:
+   Note that you may have to install the `xwayland-run` package manually so
+   that it uses the correct Python environment you are using to build the docs.
+   You can do that by cloning the sources from
+   [the xwayland-run GitLab repository](https://gitlab.freedesktop.org/ofourdan/xwayland-run)
+   and running:
 
    ```bash
    meson setup -Dcompositor=weston --prefix=/path/to/env/ -Dpython.install_env=prefix . build
@@ -851,8 +856,9 @@ or
 ```bash
 make slimgallery-live
 ```
-These builds will build the documentation with the entire gallery. The [`-live`
-variant](live-builds) will will open a browser preview and auto-rebuild any pages you edit.
+These builds will build the documentation with the entire gallery. The
+[`-live` variant](live-builds) will will open a browser preview and
+auto-rebuild any pages you edit.
 ````
 
 ````{dropdown} napari/docs and a single example in the gallery
@@ -868,9 +874,10 @@ or
 ```bash
 make slimgallery-live-vortex
 ```
-This will only execute and build the single chosen example. The [`-live`
-variant](live-builds) will open a browser preview and auto-rebuild the single example or
-any other `docs` pages on edit, but it will not run any other code cells.
+This will only execute and build the single chosen example. The
+[`-live` variant](live-builds) will open a browser preview and auto-rebuild the
+single example or any other `docs` pages on edit, but it will not run any other
+code cells.
 ````
 
 ##### Make: utilities
@@ -1073,9 +1080,10 @@ if __name__ == '__main__':
     napari.run()
 ```
 
-is not necessary—you can copy-paste the code above it. However, it is required when running examples as scripts, using for example `python add_image.py`.
-Because our example gallery is built from Python scripts, you need to ensure this
-block is present in all contributed examples.
+is not necessary—you can copy-paste the code above it. However, it is required
+when running examples as scripts, using for example `python add_image.py`.
+Because our example gallery is built from Python scripts, you need to ensure
+this block is present in all contributed examples.
 ````
 
 Finally, you can find the current example dependencies in

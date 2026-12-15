@@ -57,7 +57,7 @@
   <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
 <link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="../../../_static/documentation_options.js?v=ec408575"></script>
+    <script src="../../../_static/documentation_options.js?v=d885caa4"></script>
     <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -1099,9 +1099,10 @@ resulting in napari windows popping up repeatedly.</p>
 </div>
 <p>These will not build any of the external content (such as the gallery) and will
 not execute code cells. <code class="docutils literal notranslate"><span class="pre">slimfast</span></code> will run the build in parallel, which can be
-significantly faster on multi-core machines (under a minute), while <code class="docutils literal notranslate"><span class="pre">slimfast-live</span></code>
-will open a browser preview and auto-rebuild any pages you edit.
-The first run will be a full build of that target; subsequent rebuilds only process changed files.</p>
+significantly faster on multi-core machines (under a minute), while
+<code class="docutils literal notranslate"><span class="pre">slimfast-live</span></code> will open a browser preview and auto-rebuild any pages you
+edit. The first run will be a full build of that target; subsequent rebuilds
+only process changed files.</p>
 </div>
 </section>
 <section id="additional-utilities">
@@ -1270,7 +1271,8 @@ be rebuilt.</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>make<span class="w"> </span>html-live<span class="w"> </span><span class="nv">SPHINXOPTS</span><span class="o">=</span><span class="s2">"-j4"</span>
 </pre></div>
 </div>
-<p>Note: using <code class="docutils literal notranslate"><span class="pre">-j4</span></code> will parallelize the build over 4 cores and can result in crashes.</p>
+<p>Note: using <code class="docutils literal notranslate"><span class="pre">-j4</span></code> will parallelize the build over 4 cores and can result in
+crashes.</p>
 </div>
 <div class="tip admonition">
 <p class="admonition-title">Headless GUI builds</p>
@@ -1283,18 +1285,21 @@ installed on your system, you can use the <code class="docutils literal notransl
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>make<span class="w"> </span>docs-xvfb
 </pre></div>
 </div>
-<p>This will prevent all but the first napari window from being shown during the docs
-build.</p>
+<p>This will prevent all but the first napari window from being shown during
+the docs build.</p>
 </li>
-<li><p>If you are using <strong>Wayland</strong> as your display server, and you have <code class="docutils literal notranslate"><span class="pre">xwfb-run</span></code> installed
-on your system (part of the <a class="reference external" href="https://gitlab.freedesktop.org/ofourdan/xwayland-run">xwayland-run utilities</a>,
+<li><p>If you are using <strong>Wayland</strong> as your display server, and you have <code class="docutils literal notranslate"><span class="pre">xwfb-run</span></code>
+installed on your system (part of the
+<a class="reference external" href="https://gitlab.freedesktop.org/ofourdan/xwayland-run">xwayland-run utilities</a>,
 you can use the <code class="docutils literal notranslate"><span class="pre">docs-xwfb</span></code> command:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>make<span class="w"> </span>docs-xwfb
 </pre></div>
 </div>
-<p>Note that you may have to install the <code class="docutils literal notranslate"><span class="pre">xwayland-run</span></code> package manually so that it
-uses the correct Python environment you are using to build the docs. You can do that
-by cloning the sources from <a class="reference external" href="https://gitlab.freedesktop.org/ofourdan/xwayland-run">the xwayland-run GitLab repository</a> and running:</p>
+<p>Note that you may have to install the <code class="docutils literal notranslate"><span class="pre">xwayland-run</span></code> package manually so
+that it uses the correct Python environment you are using to build the docs.
+You can do that by cloning the sources from
+<a class="reference external" href="https://gitlab.freedesktop.org/ofourdan/xwayland-run">the xwayland-run GitLab repository</a>
+and running:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>meson<span class="w"> </span>setup<span class="w"> </span>-Dcompositor<span class="o">=</span>weston<span class="w"> </span>--prefix<span class="o">=</span>/path/to/env/<span class="w"> </span>-Dpython.install_env<span class="o">=</span>prefix<span class="w"> </span>.<span class="w"> </span>build
 meson<span class="w"> </span>install<span class="w"> </span>-C<span class="w"> </span>build
 </pre></div>
@@ -1342,8 +1347,9 @@ outputs</strong>, then you can use:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>make<span class="w"> </span>slimgallery-live
 </pre></div>
 </div>
-<p class="sd-card-text">These builds will build the documentation with the entire gallery. The <a class="reference internal" href="#live-builds"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">-live</span></code>
-variant</span></a> will will open a browser preview and auto-rebuild any pages you edit.</p>
+<p class="sd-card-text">These builds will build the documentation with the entire gallery. The
+<a class="reference internal" href="#live-builds"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">-live</span></code> variant</span></a> will will open a browser preview and
+auto-rebuild any pages you edit.</p>
 </div>
 </details><details class="sd-sphinx-override sd-dropdown sd-card sd-mb-3">
 <summary class="sd-summary-title sd-card-header">
@@ -1359,9 +1365,10 @@ example, run:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>make<span class="w"> </span>slimgallery-live-vortex
 </pre></div>
 </div>
-<p class="sd-card-text">This will only execute and build the single chosen example. The <a class="reference internal" href="#live-builds"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">-live</span></code>
-variant</span></a> will open a browser preview and auto-rebuild the single example or
-any other <code class="docutils literal notranslate"><span class="pre">docs</span></code> pages on edit, but it will not run any other code cells.</p>
+<p class="sd-card-text">This will only execute and build the single chosen example. The
+<a class="reference internal" href="#live-builds"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">-live</span></code> variant</span></a> will open a browser preview and auto-rebuild the
+single example or any other <code class="docutils literal notranslate"><span class="pre">docs</span></code> pages on edit, but it will not run any other
+code cells.</p>
 </div>
 </details><p class="rubric" id="make-utilities">Make: utilities</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>make<span class="w"> </span>clean
@@ -1544,9 +1551,10 @@ Jupyter notebook or IPython console), the block</p>
     <span class="n">napari</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
 </pre></div>
 </div>
-<p>is not necessary—you can copy-paste the code above it. However, it is required when running examples as scripts, using for example <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">add_image.py</span></code>.
-Because our example gallery is built from Python scripts, you need to ensure this
-block is present in all contributed examples.</p>
+<p>is not necessary—you can copy-paste the code above it. However, it is required
+when running examples as scripts, using for example <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">add_image.py</span></code>.
+Because our example gallery is built from Python scripts, you need to ensure
+this block is present in all contributed examples.</p>
 </div>
 <p>Finally, you can find the current example dependencies in
 <a class="reference external" href="https://github.com/napari/napari/blob/main/pyproject.toml">the <code class="docutils literal notranslate"><span class="pre">pyproject.toml</span></code> of napari/napari</a>

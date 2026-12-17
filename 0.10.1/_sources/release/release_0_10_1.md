@@ -1,5 +1,4 @@
 # napari 0.10.1
-⚠️ *Note: these release notes are still in draft while 0.10.1rc4 is in prerelease testing.* ⚠️
 
 *Thu, Dec 03, 2026*
 
@@ -115,8 +114,8 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - fix numpy import to flow control in threading guide ([docs#1236](https://github.com/napari/docs/pull/1236))
 - release notes v0.10.1rc3 ([docs#1237](https://github.com/napari/docs/pull/1237))
 - Download data from our mirror for open_images.md ([docs#1241](https://github.com/napari/docs/pull/1241))
-- [pre-commit.ci] pre-commit autoupdate ([docs#1242](https://github.com/napari/docs/pull/1242))
 - v0.10.1rc4 release notes ([docs#1247](https://github.com/napari/docs/pull/1247))
+- Final release notes v0.10.1 ([docs#1249](https://github.com/napari/docs/pull/1249))
 - TYP: add type hints in `_evented_list.py` ([#9241](https://github.com/napari/napari/pull/9241))
 - docs: update moved tutorial links in two examples ([#9810](https://github.com/napari/napari/pull/9810))
 - Add Parameters section to `compute_nice_ticks docstring` ([#9842](https://github.com/napari/napari/pull/9842))
@@ -125,18 +124,12 @@ The napari codebase is getting more and move type annotation coverage! This rele
 
 ## Other Pull Requests
 
-- [pre-commit.ci] pre-commit autoupdate ([docs#1189](https://github.com/napari/docs/pull/1189))
 - fix: update the link check config in conf.py and linkcheck.yml ([docs#1196](https://github.com/napari/docs/pull/1196))
-- ci(dependabot): bump the github-actions group with 4 updates ([docs#1198](https://github.com/napari/docs/pull/1198))
 - Fix Make on Windows to use env vars during docs builds ([docs#1203](https://github.com/napari/docs/pull/1203))
 - fix: allow redirects and ignore blocked hosts in the link check ([docs#1207](https://github.com/napari/docs/pull/1207))
 - ci: cut the runtime of the nightly link check ([docs#1215](https://github.com/napari/docs/pull/1215))
 - update circle ci redirector version ([docs#1218](https://github.com/napari/docs/pull/1218))
-- [pre-commit.ci] pre-commit autoupdate ([docs#1222](https://github.com/napari/docs/pull/1222))
 - Silence sphinx-design==0.8.0 warning ([docs#1223](https://github.com/napari/docs/pull/1223))
-- [pre-commit.ci] pre-commit autoupdate ([docs#1232](https://github.com/napari/docs/pull/1232))
-- ci(dependabot): bump napari/napari/.github/workflows/edit_pr_description.yml from 0.9.2 to 0.10.0 in the github-actions group ([docs#1233](https://github.com/napari/docs/pull/1233))
-- [pre-commit.ci] pre-commit autoupdate ([docs#1243](https://github.com/napari/docs/pull/1243))
 - Replace ply file with self-hosted utah teapot ([docs#1248](https://github.com/napari/docs/pull/1248))
 - Add CITATION.cff validation and re-order authors (with pre-commit) ([#9155](https://github.com/napari/napari/pull/9155))
 - TYP: add type hints in `_layer_delegate.py` ([#9157](https://github.com/napari/napari/pull/9157))
@@ -158,18 +151,13 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - Remove unused grid_points_in_poly function ([#9802](https://github.com/napari/napari/pull/9802))
 - ci: default toxworkdir to {toxinidir}/.tox ([#9826](https://github.com/napari/napari/pull/9826))
 - MAINT, DX: Add first contribution bot ([#9841](https://github.com/napari/napari/pull/9841))
-- ci(dependabot): bump the actions group across 1 directory with 9 updates ([#9843](https://github.com/napari/napari/pull/9843))
-- Update `hypothesis`, `ipython`, `npe2`, `platformdirs`, `pydantic`, `pydantic-settings`, `pyqt6`, `pyqt6-qt6`, `pytest`, `superqt`, `tensorstore`, `virtualenv`, `wrapt` ([#9844](https://github.com/napari/napari/pull/9844))
 - Block `tox` 4.67.5 for pre tests to make it working ([#9846](https://github.com/napari/napari/pull/9846))
 - Enable stacktrace, disable graphviz in `--pre` tests ([#9847](https://github.com/napari/napari/pull/9847))
-- [pre-commit.ci] pre-commit autoupdate ([#9851](https://github.com/napari/napari/pull/9851))
 - Speed up test suite: gc.freeze, cached builtins manifest, no sleeps in label color tests ([#9854](https://github.com/napari/napari/pull/9854))
 - Fix deadlock between slicing thread and main thread on PySide6 ([#9856](https://github.com/napari/napari/pull/9856))
 - Import napari packages from the installed package in tests ([#9867](https://github.com/napari/napari/pull/9867))
 - Fail quicker at end of test sections on CI ([#9868](https://github.com/napari/napari/pull/9868))
 - Use `_QtMainWindow` instead of `ensure_main_thread` for `Notification` ([#9871](https://github.com/napari/napari/pull/9871))
-- Update `coverage`, `hypothesis`, `ipython`, `npe2`, `pandas`, `platformdirs`, `pydantic`, `tifffile`, `virtualenv` ([#9873](https://github.com/napari/napari/pull/9873))
-- [pre-commit.ci] pre-commit autoupdate ([#9877](https://github.com/napari/napari/pull/9877))
 - Update the comment in `VispyCanvas.screenshot()` to reflect current state ([#9878](https://github.com/napari/napari/pull/9878))
 - Remove stubgen from napari workflow, fix type annotation and naming of helpers ([#9879](https://github.com/napari/napari/pull/9879))
 - Fix flaky test_play_button and abort when closing a playing QtDims ([#9885](https://github.com/napari/napari/pull/9885))
@@ -180,7 +168,6 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - Silence SC2016 for the git credential helper in upgrade_test_constraints ([#9896](https://github.com/napari/napari/pull/9896))
 - Fix missing f-prefix in git diff error message of `check_updated_packages` ([#9899](https://github.com/napari/napari/pull/9899))
 - Use PySide6-Essentials instead of the PySide6 metapackage ([#9905](https://github.com/napari/napari/pull/9905))
-- [pre-commit.ci] pre-commit autoupdate ([#9909](https://github.com/napari/napari/pull/9909))
 - Fix zizmor alerts that do not conflict with actionlint ([#9919](https://github.com/napari/napari/pull/9919))
 - Remove unused unit registry accessor ([#9920](https://github.com/napari/napari/pull/9920))
 - Configure uv to enforce numpy from wheel on python 3.14 ([#9922](https://github.com/napari/napari/pull/9922))
@@ -194,20 +181,41 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - Pin pre-commit hooks by hash instead of revision ([#9948](https://github.com/napari/napari/pull/9948))
 - Move updating of pre-commit hooks to dependabot ([#9949](https://github.com/napari/napari/pull/9949))
 - Fix remove unused helper function  _provide_qt_viewer_or_raise ([#9953](https://github.com/napari/napari/pull/9953))
-- [pre-commit.ci] pre-commit autoupdate ([#9956](https://github.com/napari/napari/pull/9956))
 - Replace actionlint with jactionlint ([#9960](https://github.com/napari/napari/pull/9960))
 - MAINT, DX: Add triage bot to autoclose PRs ([#9961](https://github.com/napari/napari/pull/9961))
 - Improve amip tests ([#9963](https://github.com/napari/napari/pull/9963))
 - Mnt/Fix: pin minimum uv so that lock can solve ([#9965](https://github.com/napari/napari/pull/9965))
 - Skip heavy CI for text-only and examples-only PRs ([#9972](https://github.com/napari/napari/pull/9972))
-- Update `babel`, `coverage`, `dask`, `hypothesis`, `lxml`, `platformdirs`, `pyqt6-qt6`, `tensorstore`, `tifffile`, `virtualenv` ([#9975](https://github.com/napari/napari/pull/9975))
 - Move Caroline Malin-Mayor to the core team section of CITATION.cff ([#9983](https://github.com/napari/napari/pull/9983))
-- ci(dependabot): bump the actions group with 4 updates ([#9984](https://github.com/napari/napari/pull/9984))
 - Exclude Qt 6.11.3 and 6.12.0 to prevent broken sliders ([#9985](https://github.com/napari/napari/pull/9985))
-- Update `hypothesis`, `pandas`, `pydantic-settings`, `virtualenv`, `xarray` ([#9993](https://github.com/napari/napari/pull/9993))
-- [pre-commit.ci] pre-commit autoupdate ([#10004](https://github.com/napari/napari/pull/10004))
 - TYP: Remove unused ignores in layer_delegate ([#10033](https://github.com/napari/napari/pull/10033))
 - Block `docstring_parser==1.0.0a1` and clean denylist file  ([#10035](https://github.com/napari/napari/pull/10035))
+
+## Automated
+
+<details>
+<summary>18 automated pull requests</summary>
+
+- [pre-commit.ci] pre-commit autoupdate ([docs#1189](https://github.com/napari/docs/pull/1189))
+- ci(dependabot): bump the github-actions group with 4 updates ([docs#1198](https://github.com/napari/docs/pull/1198))
+- [pre-commit.ci] pre-commit autoupdate ([docs#1222](https://github.com/napari/docs/pull/1222))
+- [pre-commit.ci] pre-commit autoupdate ([docs#1232](https://github.com/napari/docs/pull/1232))
+- ci(dependabot): bump napari/napari/.github/workflows/edit_pr_description.yml from 0.9.2 to 0.10.0 in the github-actions group ([docs#1233](https://github.com/napari/docs/pull/1233))
+- [pre-commit.ci] pre-commit autoupdate ([docs#1242](https://github.com/napari/docs/pull/1242))
+- [pre-commit.ci] pre-commit autoupdate ([docs#1243](https://github.com/napari/docs/pull/1243))
+- ci(dependabot): bump the actions group across 1 directory with 9 updates ([#9843](https://github.com/napari/napari/pull/9843))
+- Update `hypothesis`, `ipython`, `npe2`, `platformdirs`, `pydantic`, `pydantic-settings`, `pyqt6`, `pyqt6-qt6`, `pytest`, `superqt`, `tensorstore`, `virtualenv`, `wrapt` ([#9844](https://github.com/napari/napari/pull/9844))
+- [pre-commit.ci] pre-commit autoupdate ([#9851](https://github.com/napari/napari/pull/9851))
+- Update `coverage`, `hypothesis`, `ipython`, `npe2`, `pandas`, `platformdirs`, `pydantic`, `tifffile`, `virtualenv` ([#9873](https://github.com/napari/napari/pull/9873))
+- [pre-commit.ci] pre-commit autoupdate ([#9877](https://github.com/napari/napari/pull/9877))
+- [pre-commit.ci] pre-commit autoupdate ([#9909](https://github.com/napari/napari/pull/9909))
+- [pre-commit.ci] pre-commit autoupdate ([#9956](https://github.com/napari/napari/pull/9956))
+- Update `babel`, `coverage`, `dask`, `hypothesis`, `lxml`, `platformdirs`, `pyqt6-qt6`, `tensorstore`, `tifffile`, `virtualenv` ([#9975](https://github.com/napari/napari/pull/9975))
+- ci(dependabot): bump the actions group with 4 updates ([#9984](https://github.com/napari/napari/pull/9984))
+- Update `hypothesis`, `pandas`, `pydantic-settings`, `virtualenv`, `xarray` ([#9993](https://github.com/napari/napari/pull/9993))
+- [pre-commit.ci] pre-commit autoupdate ([#10004](https://github.com/napari/napari/pull/10004))
+
+</details>
 
 
 ## 26 authors added to this release (alphabetical)
@@ -218,17 +226,17 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - [Aniket](https://github.com/napari/napari/commits?author=Aniketsy) - @Aniketsy
 - [Brian Northan](https://github.com/napari/napari/commits?author=bnorthan) - @bnorthan +
 - [Carlos Mario Rodriguez Reza](https://github.com/napari/napari/commits?author=carlosmariorr) - @carlosmariorr
-- [Clément Caporal](https://github.com/napari/napari/commits?author=ClementCaporal) ([docs](https://github.com/napari/docs/commits?author=ClementCaporal))  - @ClementCaporal
+- [Clément Caporal](https://github.com/napari/napari/commits?author=ClementCaporal) ([docs](https://github.com/napari/docs/commits?author=ClementCaporal)) - @ClementCaporal
 - [Felipe Cybis Pereira](https://github.com/napari/napari/commits?author=FelipeCybis) - @FelipeCybis
-- [Grzegorz Bokota](https://github.com/napari/napari/commits?author=Czaki) ([docs](https://github.com/napari/docs/commits?author=Czaki))  - @Czaki
+- [Grzegorz Bokota](https://github.com/napari/napari/commits?author=Czaki) ([docs](https://github.com/napari/docs/commits?author=Czaki)) - @Czaki
 - [Ilgın ](https://github.com/napari/docs/commits?author=zelihaguven) - @zelihaguven +
 - [Jacopo Abramo](https://github.com/napari/napari/commits?author=jacopoabramo) - @jacopoabramo
 - [Jaesung Park](https://github.com/napari/napari/commits?author=jaesungkr) - @jaesungkr +
 - [Juan Nunez-Iglesias](https://github.com/napari/docs/commits?author=jni) - @jni
 - [KallineB](https://github.com/napari/napari/commits?author=KallineB) - @KallineB +
 - [lettyz3](https://github.com/napari/napari/commits?author=lettyz3) - @lettyz3
-- [Lorenzo Gaifas](https://github.com/napari/napari/commits?author=brisvag) ([docs](https://github.com/napari/docs/commits?author=brisvag))  - @brisvag
-- [Lundy Bernard](https://github.com/napari/napari/commits?author=lundybernard) ([docs](https://github.com/napari/docs/commits?author=lundybernard))  - @lundybernard
+- [Lorenzo Gaifas](https://github.com/napari/napari/commits?author=brisvag) ([docs](https://github.com/napari/docs/commits?author=brisvag)) - @brisvag
+- [Lundy Bernard](https://github.com/napari/napari/commits?author=lundybernard) ([docs](https://github.com/napari/docs/commits?author=lundybernard)) - @lundybernard
 - [Lyinno](https://github.com/napari/napari/commits?author=Lyinno) - @Lyinno
 - [Maria Laura Soares](https://github.com/napari/napari/commits?author=mlaurabs) - @mlaurabs +
 - [Matthias Schabel](https://github.com/napari/napari/commits?author=matthiasschabel) - @matthiasschabel
@@ -238,7 +246,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - [Shriraj Jadhav](https://github.com/napari/napari/commits?author=Shriraj1901) - @Shriraj1901 +
 - [Sparsh Vikas](https://github.com/napari/napari/commits?author=TheCreeperrr) - @TheCreeperrr +
 - [Suyash Naik](https://github.com/napari/napari/commits?author=Suyash-Naik) - @Suyash-Naik
-- [Tim Monko](https://github.com/napari/napari/commits?author=TimMonko) ([docs](https://github.com/napari/docs/commits?author=TimMonko))  - @TimMonko
+- [Tim Monko](https://github.com/napari/napari/commits?author=TimMonko) ([docs](https://github.com/napari/docs/commits?author=TimMonko)) - @TimMonko
 - [ymka](https://github.com/napari/napari/commits?author=i-ymka) - @i-ymka
 
 ## 16 reviewers added to this release (alphabetical)
@@ -246,18 +254,18 @@ The napari codebase is getting more and move type annotation coverage! This rele
 (+) denotes first-time contributors 🥳
 
 - [Aman kumar](https://github.com/napari/napari/commits?author=ghostiee-11) - @ghostiee-11
-- [Aniket](https://github.com/napari/napari/commits?author=Aniketsy) - @Aniketsy
-- [Ashley Anderson](https://github.com/napari/docs/commits?author=aganders3) - @aganders3
+- [Aniket](https://github.com/napari/napari/commits?author=Aniketsy) ([docs](https://github.com/napari/docs/commits?author=Aniketsy)) - @Aniketsy
+- [Ashley Anderson](https://github.com/napari/napari/commits?author=aganders3) - @aganders3
 - [Carlos Mario Rodriguez Reza](https://github.com/napari/napari/commits?author=carlosmariorr) - @carlosmariorr
-- [Clément Caporal](https://github.com/napari/napari/commits?author=ClementCaporal) ([docs](https://github.com/napari/docs/commits?author=ClementCaporal))  - @ClementCaporal
-- [Grzegorz Bokota](https://github.com/napari/napari/commits?author=Czaki) ([docs](https://github.com/napari/docs/commits?author=Czaki))  - @Czaki
+- [Clément Caporal](https://github.com/napari/napari/commits?author=ClementCaporal) - @ClementCaporal
+- [Grzegorz Bokota](https://github.com/napari/napari/commits?author=Czaki) ([docs](https://github.com/napari/docs/commits?author=Czaki)) - @Czaki
 - [Ilgın ](https://github.com/napari/docs/commits?author=zelihaguven) - @zelihaguven +
-- [Jacopo Abramo](https://github.com/napari/napari/commits?author=jacopoabramo) - @jacopoabramo
-- [Juan Nunez-Iglesias](https://github.com/napari/docs/commits?author=jni) - @jni
+- [Jacopo Abramo](https://github.com/napari/napari/commits?author=jacopoabramo) ([docs](https://github.com/napari/docs/commits?author=jacopoabramo)) - @jacopoabramo
+- [Juan Nunez-Iglesias](https://github.com/napari/napari/commits?author=jni) ([docs](https://github.com/napari/docs/commits?author=jni)) - @jni
 - [lettyz3](https://github.com/napari/napari/commits?author=lettyz3) - @lettyz3
-- [Lorenzo Gaifas](https://github.com/napari/napari/commits?author=brisvag) ([docs](https://github.com/napari/docs/commits?author=brisvag))  - @brisvag
-- [Lundy Bernard](https://github.com/napari/napari/commits?author=lundybernard) ([docs](https://github.com/napari/docs/commits?author=lundybernard))  - @lundybernard +
+- [Lorenzo Gaifas](https://github.com/napari/napari/commits?author=brisvag) ([docs](https://github.com/napari/docs/commits?author=brisvag)) - @brisvag
+- [Lundy Bernard](https://github.com/napari/napari/commits?author=lundybernard) ([docs](https://github.com/napari/docs/commits?author=lundybernard)) - @lundybernard +
 - [Melissa Weber Mendonça](https://github.com/napari/napari/commits?author=melissawm) - @melissawm
 - [Peter Sobolewski](https://github.com/napari/napari/commits?author=psobolewskiPhD) - @psobolewskiPhD
 - [Sparsh Vikas](https://github.com/napari/napari/commits?author=TheCreeperrr) - @TheCreeperrr +
-- [Tim Monko](https://github.com/napari/napari/commits?author=TimMonko) ([docs](https://github.com/napari/docs/commits?author=TimMonko))  - @TimMonko
+- [Tim Monko](https://github.com/napari/napari/commits?author=TimMonko) ([docs](https://github.com/napari/docs/commits?author=TimMonko)) - @TimMonko

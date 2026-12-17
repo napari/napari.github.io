@@ -187,7 +187,7 @@ Some specific file formats have dedicated reader plugins. Here, we use the
 example of mesh formats that can be visualized in the surface layer. The
 [`napari-meshio`](https://napari-hub.org/plugins/napari-meshio.html) plugin
 provides a reader to open a mesh file such as this
-[example ply file](https://people.sc.fsu.edu/~jburkardt/data/ply/airplane.ply).
+[ply file of the Utah Teapot](https://data.napari.dev/tutorials/teapot.ply).
 The plugin can be installed using the napari plugin manager or your preferred
 Python package manager.
 
@@ -195,9 +195,9 @@ Python package manager.
 :tags: [remove-cell]
 
 file_path_ply = pooch.retrieve(
-    url="https://people.sc.fsu.edu/~jburkardt/data/ply/airplane.ply",
-    known_hash='370846416b2d0d9c574e356a5b43c7aac2db748761daab270fdd1331f97305a8', 
-    fname="airplane.ply",
+    url="https://data.napari.dev/tutorials/teapot.ply",
+    known_hash='18e0c6cc2bc46311ae1747d9dbaaafefabd113bdddb3ca9609ed097399e5b189', 
+    fname="teapot.ply",
     path=download_folder
 )
 ```
@@ -209,7 +209,7 @@ viewer = napari.Viewer()
 viewer.open(file_path_ply, plugin='napari-meshio')
 viewer.dims.ndisplay = 3
 viewer.scene.camera.angles = (92, -24, 15)
-nbscreenshot(viewer, alt_text="napari viewer showing a 3D mesh of an airplane opened via napari-meshio.")
+nbscreenshot(viewer, alt_text="napari viewer showing a 3D mesh of the Utah Teapot opened via napari-meshio.")
 ```
 
 ```{code-cell} python

@@ -4,7 +4,7 @@
 
 Each section shows the highlights from recent releases. Click on the version links to view the complete release notes.
 
-*Last updated: December 15, 2026*
+*Last updated: December 17, 2026*
 
 
 ## Recent Releases (Last 3 Months)
@@ -15,6 +15,8 @@ Latest features and improvements:
 :open:
 
 This is a maintenance-focused release: it has few new features, but contains a ton of performance and maintenance work that will enhance both working _with_ napari and _on_ napari! And of course, tons of bug fixes :)
+
+Note that due to an issue with out apple signing certificate, this release won't have a MacOS bundle; it should be back on the next release around January 2027. Sorry about that!
 
 ### CI speedups and improvements
 
@@ -91,9 +93,6 @@ Some plugin dock widgets are wider than they are tall, fitting poorly on the rig
       default_dock_area: bottom
       tabify: True
 ```
-
-
-- Remove `PyQt5` support, part 1 ([#9650](https://github.com/napari/napari/pull/9650))
 
 [View full release notes →](release_0_10_0)
 

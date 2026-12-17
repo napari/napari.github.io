@@ -1,5 +1,5 @@
 # napari 0.10.1
-⚠️ *Note: these release notes are still in draft while 0.10.1rc3 is in prerelease testing.* ⚠️
+⚠️ *Note: these release notes are still in draft while 0.10.1rc4 is in prerelease testing.* ⚠️
 
 *Thu, Dec 03, 2026*
 
@@ -17,6 +17,8 @@ napari follows [EffVer (Intended Effort Versioning)](https://effver.org/); this 
 ## Highlights
 
 This is a maintenance-focused release: it has few new features, but contains a ton of performance and maintenance work that will enhance both working _with_ napari and _on_ napari! And of course, tons of bug fixes :)
+
+Note that due to an issue with out apple signing certificate, this release won't have a MacOS bundle; it should be back on the next release around January 2027. Sorry about that!
 
 ### CI speedups and improvements
 
@@ -99,6 +101,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - docs: update links that redirect to a canonical page ([docs#1210](https://github.com/napari/docs/pull/1210))
 - Super  speed up the UI diagram prep ([docs#1212](https://github.com/napari/docs/pull/1212))
 - perf: add napari pull and issue links to linkcheck_ignore ([docs#1214](https://github.com/napari/docs/pull/1214))
+- Remove stray PR line from 0.10 release notes ([docs#1216](https://github.com/napari/docs/pull/1216))
 - docs: add section anchors and https to five links ([docs#1217](https://github.com/napari/docs/pull/1217))
 - add draft release notes for 0.10.1 ([docs#1221](https://github.com/napari/docs/pull/1221))
 - Fix example highlight styling on the homepage ([docs#1224](https://github.com/napari/docs/pull/1224))
@@ -113,6 +116,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - release notes v0.10.1rc3 ([docs#1237](https://github.com/napari/docs/pull/1237))
 - Download data from our mirror for open_images.md ([docs#1241](https://github.com/napari/docs/pull/1241))
 - [pre-commit.ci] pre-commit autoupdate ([docs#1242](https://github.com/napari/docs/pull/1242))
+- v0.10.1rc4 release notes ([docs#1247](https://github.com/napari/docs/pull/1247))
 - TYP: add type hints in `_evented_list.py` ([#9241](https://github.com/napari/napari/pull/9241))
 - docs: update moved tutorial links in two examples ([#9810](https://github.com/napari/napari/pull/9810))
 - Add Parameters section to `compute_nice_ticks docstring` ([#9842](https://github.com/napari/napari/pull/9842))
@@ -133,6 +137,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - [pre-commit.ci] pre-commit autoupdate ([docs#1232](https://github.com/napari/docs/pull/1232))
 - ci(dependabot): bump napari/napari/.github/workflows/edit_pr_description.yml from 0.9.2 to 0.10.0 in the github-actions group ([docs#1233](https://github.com/napari/docs/pull/1233))
 - [pre-commit.ci] pre-commit autoupdate ([docs#1243](https://github.com/napari/docs/pull/1243))
+- Replace ply file with self-hosted utah teapot ([docs#1248](https://github.com/napari/docs/pull/1248))
 - Add CITATION.cff validation and re-order authors (with pre-commit) ([#9155](https://github.com/napari/napari/pull/9155))
 - TYP: add type hints in `_layer_delegate.py` ([#9157](https://github.com/napari/napari/pull/9157))
 - TYP: add type hints in `_vispy/canvas.py` and `base.py` ([#9202](https://github.com/napari/napari/pull/9202))
@@ -194,6 +199,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - MAINT, DX: Add triage bot to autoclose PRs ([#9961](https://github.com/napari/napari/pull/9961))
 - Improve amip tests ([#9963](https://github.com/napari/napari/pull/9963))
 - Mnt/Fix: pin minimum uv so that lock can solve ([#9965](https://github.com/napari/napari/pull/9965))
+- Skip heavy CI for text-only and examples-only PRs ([#9972](https://github.com/napari/napari/pull/9972))
 - Update `babel`, `coverage`, `dask`, `hypothesis`, `lxml`, `platformdirs`, `pyqt6-qt6`, `tensorstore`, `tifffile`, `virtualenv` ([#9975](https://github.com/napari/napari/pull/9975))
 - Move Caroline Malin-Mayor to the core team section of CITATION.cff ([#9983](https://github.com/napari/napari/pull/9983))
 - ci(dependabot): bump the actions group with 4 updates ([#9984](https://github.com/napari/napari/pull/9984))
@@ -204,7 +210,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - Block `docstring_parser==1.0.0a1` and clean denylist file  ([#10035](https://github.com/napari/napari/pull/10035))
 
 
-## 25 authors added to this release (alphabetical)
+## 26 authors added to this release (alphabetical)
 
 (+) denotes first-time contributors 🥳
 
@@ -218,6 +224,7 @@ The napari codebase is getting more and move type annotation coverage! This rele
 - [Ilgın ](https://github.com/napari/docs/commits?author=zelihaguven) - @zelihaguven +
 - [Jacopo Abramo](https://github.com/napari/napari/commits?author=jacopoabramo) - @jacopoabramo
 - [Jaesung Park](https://github.com/napari/napari/commits?author=jaesungkr) - @jaesungkr +
+- [Juan Nunez-Iglesias](https://github.com/napari/docs/commits?author=jni) - @jni
 - [KallineB](https://github.com/napari/napari/commits?author=KallineB) - @KallineB +
 - [lettyz3](https://github.com/napari/napari/commits?author=lettyz3) - @lettyz3
 - [Lorenzo Gaifas](https://github.com/napari/napari/commits?author=brisvag) ([docs](https://github.com/napari/docs/commits?author=brisvag))  - @brisvag

@@ -183,48 +183,48 @@ graph LR
 napari/
 ├─_qt/
 │ ├─_qapp_model/
-│ │ ├─__init__.py
 │ │ ├─injection/
-│ │ │ ├─_qproviders.py
-│ │ │ └─_qprocessors.py
-│ │ ├─qactions/
-│ │ │ ├─__init__.py
-│ │ │ └─_layerlist_context.py
-│ │ └─_menus.py
+│ │ │ ├─_qprocessors.py
+│ │ │ └─_qproviders.py
+│ │ ├─_menus.py
+│ │ ├─__init__.py
+│ │ └─qactions/
+│ │   ├─_layerlist_context.py
+│ │   └─__init__.py
 │ ├─qt_main_window.py
+│ ├─qt_viewer.py
 │ ├─qt_resources/
 │ │ └─__init__.py
-│ ├─containers/
-│ │ ├─_factory.py
-│ │ ├─qt_layer_list.py
-│ │ ├─qt_list_model.py
-│ │ ├─qt_list_view.py
-│ │ ├─_base_item_view.py
-│ │ ├─_layer_delegate.py
-│ │ ├─qt_layer_model.py
-│ │ └─_base_item_model.py
-│ └─qt_viewer.py
+│ └─containers/
+│   ├─_base_item_model.py
+│   ├─qt_layer_model.py
+│   ├─qt_list_view.py
+│   ├─_layer_delegate.py
+│   ├─qt_list_model.py
+│   ├─qt_layer_list.py
+│   ├─_factory.py
+│   └─_base_item_view.py
 ├─layers/
-│ ├─surface/
+│ ├─base/
 │ │ └─__init__.py
-│ ├─__init__.py
 │ ├─labels/
 │ │ └─__init__.py
-│ ├─shapes/
+│ ├─image/
+│ │ └─__init__.py
+│ ├─__init__.py
+│ ├─utils/
+│ │ ├─layer_utils.py
+│ │ ├─__init__.py
+│ │ └─_link_layers.py
+│ ├─tracks/
+│ │ └─__init__.py
+│ ├─points/
+│ │ └─__init__.py
+│ ├─surface/
 │ │ └─__init__.py
 │ ├─vectors/
 │ │ └─__init__.py
-│ ├─base/
-│ │ └─__init__.py
-│ ├─utils/
-│ │ ├─__init__.py
-│ │ ├─layer_utils.py
-│ │ └─_link_layers.py
-│ ├─image/
-│ │ └─__init__.py
-│ ├─tracks/
-│ │ └─__init__.py
-│ └─points/
+│ └─shapes/
 │   └─__init__.py
 └─components/
   └─layerlist.py

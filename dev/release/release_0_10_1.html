@@ -12,10 +12,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://napari.org/stable/release/release_0_10_1.html" />
 <meta property="og:site_name" content="napari" />
-<meta property="og:description" content="⚠️ Note: these release notes are still in draft while 0.10.1rc2 is in prerelease testing. ⚠️ Mon, Nov 23, 2026 We’re happy to announce the release of napari 0.10.1! napari is a fast, interactive, multi-dimensional image viewer for Python. It’s designed for browsing, annotating, and analyzing larg..." />
+<meta property="og:description" content="Thu, Dec 03, 2026 We’re happy to announce the release of napari 0.10.1! napari is a fast, interactive, multi-dimensional image viewer for Python. It’s designed for browsing, annotating, and analyzing large multi-dimensional images. It’s built on top of Qt (for the GUI), vispy (for performant GPU-..." />
 <meta property="og:image" content="https://napari.org/dev/_static/opengraph_image.png" />
 <meta property="og:image:alt" content="3D segmented tribolium embryo in the napari viewer" />
-<meta name="description" content="⚠️ Note: these release notes are still in draft while 0.10.1rc2 is in prerelease testing. ⚠️ Mon, Nov 23, 2026 We’re happy to announce the release of napari 0.10.1! napari is a fast, interactive, multi-dimensional image viewer for Python. It’s designed for browsing, annotating, and analyzing larg..." />
+<meta name="description" content="Thu, Dec 03, 2026 We’re happy to announce the release of napari 0.10.1! napari is a fast, interactive, multi-dimensional image viewer for Python. It’s designed for browsing, annotating, and analyzing large multi-dimensional images. It’s built on top of Qt (for the GUI), vispy (for performant GPU-..." />
 <meta name="twitter:card" content="summary_large_image" />
 
     <title>napari 0.10.1 &#8212; napari</title>
@@ -57,7 +57,7 @@
   <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
 <link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="../_static/documentation_options.js?v=d885caa4"></script>
+    <script src="../_static/documentation_options.js?v=2d00cf72"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -69,7 +69,7 @@
     <script>
         DOCUMENTATION_OPTIONS.theme_version = '0.24.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://napari.org/dev/_static/version_switcher.json';
-        DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'dev';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '0.10.1rc4';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
             true;
         </script>
@@ -83,7 +83,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="dev" />
+  <meta name="docsearch:version" content="0.10.1" />
   
     
     <script src="../_static/searchtools.js"></script>
@@ -859,8 +859,7 @@
                   
   <section class="tex2jax_ignore mathjax_ignore" id="napari-0-10-1">
 <span id="napari-0101"></span><h1>napari 0.10.1<a class="headerlink" href="#napari-0-10-1" title="Link to this heading">#</a></h1>
-<p>⚠️ <em>Note: these release notes are still in draft while 0.10.1rc2 is in prerelease testing.</em> ⚠️</p>
-<p><em>Mon, Nov 23, 2026</em></p>
+<p><em>Thu, Dec 03, 2026</em></p>
 <p>We’re happy to announce the release of napari 0.10.1!
 napari is a fast, interactive, multi-dimensional image viewer for Python.
 It’s designed for browsing, annotating, and analyzing large multi-dimensional
@@ -872,6 +871,7 @@ rendering), and the scientific Python stack (numpy, scipy).</p>
 <section id="highlights">
 <h2>Highlights<a class="headerlink" href="#highlights" title="Link to this heading">#</a></h2>
 <p>This is a maintenance-focused release: it has few new features, but contains a ton of performance and maintenance work that will enhance both working <em>with</em> napari and <em>on</em> napari! And of course, tons of bug fixes :)</p>
+<p>Note that due to an issue with out apple signing certificate, this release won’t have a MacOS bundle; it should be back on the next release around January 2027. Sorry about that!</p>
 <section id="ci-speedups-and-improvements">
 <h3>CI speedups and improvements<a class="headerlink" href="#ci-speedups-and-improvements" title="Link to this heading">#</a></h3>
 <p>Our automated testing and deploying machinery (CI) has accumulated slowness and technical debt over the years. During this release cycle, we tackled several of these issues (chief among them (<a class="reference external" href="https://github.com/napari/napari/pull/9870">#9870</a>)) and cut test time on our pull request by up to half!</p>
@@ -895,11 +895,13 @@ rendering), and the scientific Python stack (numpy, scipy).</p>
 <h2>Improvements<a class="headerlink" href="#improvements" title="Link to this heading">#</a></h2>
 <ul class="simple">
 <li><p>Anchor all viewer button popups to viewer (<a class="reference external" href="https://github.com/napari/napari/pull/8953">#8953</a>)</p></li>
+<li><p>Seed per-axis playback settings from preferences instead of binding to them (<a class="reference external" href="https://github.com/napari/napari/pull/9328">#9328</a>)</p></li>
 <li><p>Rasterize paths that leave their plane as nD lines (<a class="reference external" href="https://github.com/napari/napari/pull/9584">#9584</a>)</p></li>
 <li><p>Add percentiles option to calc_data_range and reset_contrast_limits (<a class="reference external" href="https://github.com/napari/napari/pull/9691">#9691</a>)</p></li>
 <li><p>Fix saving multiscale layers with the built-in writer (<a class="reference external" href="https://github.com/napari/napari/pull/9693">#9693</a>)</p></li>
 <li><p>Add detection of deprecated properties, create warning in EventedModel (<a class="reference external" href="https://github.com/napari/napari/pull/9701">#9701</a>)</p></li>
 <li><p>Add text scaling checkbox to Points and Shapes layer controls (<a class="reference external" href="https://github.com/napari/napari/pull/9838">#9838</a>)</p></li>
+<li><p>Enh: Add settable thickness to crosshair lines (<a class="reference external" href="https://github.com/napari/napari/pull/10026">#10026</a>)</p></li>
 </ul>
 </section>
 <section id="performance">
@@ -913,15 +915,19 @@ rendering), and the scientific Python stack (numpy, scipy).</p>
 <li><p>[perf] Use numpy for thumbnails, to avoid scipy import and duplicate code (<a class="reference external" href="https://github.com/napari/napari/pull/9858">#9858</a>)</p></li>
 <li><p>Postpone welcome widget refresh while it is not visible (<a class="reference external" href="https://github.com/napari/napari/pull/9869">#9869</a>)</p></li>
 <li><p>Skip the canvas cleanup when closing the viewer (<a class="reference external" href="https://github.com/napari/napari/pull/9870">#9870</a>)</p></li>
+<li><p>[perf] Labels: Use layer.data.dtype instead of materializing lazy arrays in get_dtype (<a class="reference external" href="https://github.com/napari/napari/pull/9912">#9912</a>)</p></li>
+<li><p>[perf] Eliminate extra current_step event on Dims step change (<a class="reference external" href="https://github.com/napari/napari/pull/9947">#9947</a>)</p></li>
 </ul>
 </section>
 <section id="bug-fixes">
 <h2>Bug Fixes<a class="headerlink" href="#bug-fixes" title="Link to this heading">#</a></h2>
 <ul class="simple">
 <li><p>TYP: add type hints in <code class="docutils literal notranslate"><span class="pre">_testsupport.py</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9237">#9237</a>)</p></li>
+<li><p>TYP: add type hints in <code class="docutils literal notranslate"><span class="pre">transforms.py</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9539">#9539</a>)</p></li>
 <li><p>Add native value search in EnumSchemaWidgets to ensure boolean type compatibility (<a class="reference external" href="https://github.com/napari/napari/pull/9591">#9591</a>)</p></li>
 <li><p>Add layers from Future results on the main thread (<a class="reference external" href="https://github.com/napari/napari/pull/9686">#9686</a>)</p></li>
 <li><p>Fix saving multiscale layers with the built-in writer (<a class="reference external" href="https://github.com/napari/napari/pull/9693">#9693</a>)</p></li>
+<li><p>Fix alternating point colors when face_color is set on an empty layer (<a class="reference external" href="https://github.com/napari/napari/pull/9709">#9709</a>)</p></li>
 <li><p>Allow private classes to generate private <code class="docutils literal notranslate"><span class="pre">_add_*</span></code> methods (<a class="reference external" href="https://github.com/napari/napari/pull/9766">#9766</a>)</p></li>
 <li><p>Include point border in Points hover and selection hit-testing (<a class="reference external" href="https://github.com/napari/napari/pull/9790">#9790</a>)</p></li>
 <li><p>Fix overlay draws during new viewboxes from new layers (<a class="reference external" href="https://github.com/napari/napari/pull/9799">#9799</a>)</p></li>
@@ -930,8 +936,17 @@ rendering), and the scientific Python stack (numpy, scipy).</p>
 <li><p>Fix disconnecting old transform in TransformChain.<strong>setitem</strong> (<a class="reference external" href="https://github.com/napari/napari/pull/9835">#9835</a>)</p></li>
 <li><p>fix <code class="docutils literal notranslate"><span class="pre">imshow</span></code> to not set <code class="docutils literal notranslate"><span class="pre">ndisplay</span></code> and <code class="docutils literal notranslate"><span class="pre">order</span></code> if not passed explicitly (<a class="reference external" href="https://github.com/napari/napari/pull/9850">#9850</a>)</p></li>
 <li><p>Fix warning notifications without arguments (<a class="reference external" href="https://github.com/napari/napari/pull/9884">#9884</a>)</p></li>
+<li><p>Fix nested slice deletion in <code class="docutils literal notranslate"><span class="pre">NestableEventedList</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9933">#9933</a>)</p></li>
 <li><p>Fix menu item chevron overlap (<a class="reference external" href="https://github.com/napari/napari/pull/9934">#9934</a>)</p></li>
 <li><p>Fix closing notifications by using keyword-only (<a class="reference external" href="https://github.com/napari/napari/pull/9935">#9935</a>)</p></li>
+<li><p>Fix eliding and clipping text in notification popups (<a class="reference external" href="https://github.com/napari/napari/pull/9939">#9939</a>)</p></li>
+<li><p>Fix shapes mesh corruption when rotate/flip change vertex count (<a class="reference external" href="https://github.com/napari/napari/pull/9946">#9946</a>)</p></li>
+<li><p>create <code class="docutils literal notranslate"><span class="pre">get_add_method_name</span></code> helper for <code class="docutils literal notranslate"><span class="pre">create_add_method</span></code> and <code class="docutils literal notranslate"><span class="pre">test_view_layer</span></code> tests (<a class="reference external" href="https://github.com/napari/napari/pull/9981">#9981</a>)</p></li>
+<li><p>Center layer controls on labels that wrap (<a class="reference external" href="https://github.com/napari/napari/pull/9989">#9989</a>)</p></li>
+<li><p>Fix: Compute continuous auto-contrast limits only once per slice (<a class="reference external" href="https://github.com/napari/napari/pull/10017">#10017</a>)</p></li>
+<li><p>Fix warnings for deprecated properties in eventedmodel (<a class="reference external" href="https://github.com/napari/napari/pull/10020">#10020</a>)</p></li>
+<li><p>Enh: Add settable thickness to crosshair lines (<a class="reference external" href="https://github.com/napari/napari/pull/10026">#10026</a>)</p></li>
+<li><p>Fix logo res (<a class="reference external" href="https://github.com/napari/napari/pull/10032">#10032</a>)</p></li>
 </ul>
 </section>
 <section id="documentation">
@@ -946,6 +961,7 @@ rendering), and the scientific Python stack (numpy, scipy).</p>
 <li><p>docs: update links that redirect to a canonical page (<a class="reference external" href="https://github.com/napari/docs/pull/1210">docs#1210</a>)</p></li>
 <li><p>Super  speed up the UI diagram prep (<a class="reference external" href="https://github.com/napari/docs/pull/1212">docs#1212</a>)</p></li>
 <li><p>perf: add napari pull and issue links to linkcheck_ignore (<a class="reference external" href="https://github.com/napari/docs/pull/1214">docs#1214</a>)</p></li>
+<li><p>Remove stray PR line from 0.10 release notes (<a class="reference external" href="https://github.com/napari/docs/pull/1216">docs#1216</a>)</p></li>
 <li><p>docs: add section anchors and https to five links (<a class="reference external" href="https://github.com/napari/docs/pull/1217">docs#1217</a>)</p></li>
 <li><p>add draft release notes for 0.10.1 (<a class="reference external" href="https://github.com/napari/docs/pull/1221">docs#1221</a>)</p></li>
 <li><p>Fix example highlight styling on the homepage (<a class="reference external" href="https://github.com/napari/docs/pull/1224">docs#1224</a>)</p></li>
@@ -955,6 +971,12 @@ rendering), and the scientific Python stack (numpy, scipy).</p>
 <li><p>Use livingobjects.ebi.ac.uk for IDR zarr sample in open_images (<a class="reference external" href="https://github.com/napari/docs/pull/1229">docs#1229</a>)</p></li>
 <li><p>Last release notes update for 0.10.1 (rc1) (<a class="reference external" href="https://github.com/napari/docs/pull/1230">docs#1230</a>)</p></li>
 <li><p>v0.10.1rc2 release notes (<a class="reference external" href="https://github.com/napari/docs/pull/1231">docs#1231</a>)</p></li>
+<li><p>Add Caroline Malin-Mayor to the core team (<a class="reference external" href="https://github.com/napari/docs/pull/1234">docs#1234</a>)</p></li>
+<li><p>fix numpy import to flow control in threading guide (<a class="reference external" href="https://github.com/napari/docs/pull/1236">docs#1236</a>)</p></li>
+<li><p>release notes v0.10.1rc3 (<a class="reference external" href="https://github.com/napari/docs/pull/1237">docs#1237</a>)</p></li>
+<li><p>Download data from our mirror for open_images.md (<a class="reference external" href="https://github.com/napari/docs/pull/1241">docs#1241</a>)</p></li>
+<li><p>v0.10.1rc4 release notes (<a class="reference external" href="https://github.com/napari/docs/pull/1247">docs#1247</a>)</p></li>
+<li><p>Final release notes v0.10.1 (<a class="reference external" href="https://github.com/napari/docs/pull/1249">docs#1249</a>)</p></li>
 <li><p>TYP: add type hints in <code class="docutils literal notranslate"><span class="pre">_evented_list.py</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9241">#9241</a>)</p></li>
 <li><p>docs: update moved tutorial links in two examples (<a class="reference external" href="https://github.com/napari/napari/pull/9810">#9810</a>)</p></li>
 <li><p>Add Parameters section to <code class="docutils literal notranslate"><span class="pre">compute_nice_ticks</span> <span class="pre">docstring</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9842">#9842</a>)</p></li>
@@ -965,41 +987,40 @@ rendering), and the scientific Python stack (numpy, scipy).</p>
 <section id="other-pull-requests">
 <h2>Other Pull Requests<a class="headerlink" href="#other-pull-requests" title="Link to this heading">#</a></h2>
 <ul class="simple">
-<li><p>[pre-commit.ci] pre-commit autoupdate (<a class="reference external" href="https://github.com/napari/docs/pull/1189">docs#1189</a>)</p></li>
 <li><p>fix: update the link check config in conf.py and linkcheck.yml (<a class="reference external" href="https://github.com/napari/docs/pull/1196">docs#1196</a>)</p></li>
-<li><p>ci(dependabot): bump the github-actions group with 4 updates (<a class="reference external" href="https://github.com/napari/docs/pull/1198">docs#1198</a>)</p></li>
 <li><p>Fix Make on Windows to use env vars during docs builds (<a class="reference external" href="https://github.com/napari/docs/pull/1203">docs#1203</a>)</p></li>
 <li><p>fix: allow redirects and ignore blocked hosts in the link check (<a class="reference external" href="https://github.com/napari/docs/pull/1207">docs#1207</a>)</p></li>
 <li><p>ci: cut the runtime of the nightly link check (<a class="reference external" href="https://github.com/napari/docs/pull/1215">docs#1215</a>)</p></li>
 <li><p>update circle ci redirector version (<a class="reference external" href="https://github.com/napari/docs/pull/1218">docs#1218</a>)</p></li>
-<li><p>[pre-commit.ci] pre-commit autoupdate (<a class="reference external" href="https://github.com/napari/docs/pull/1222">docs#1222</a>)</p></li>
 <li><p>Silence sphinx-design==0.8.0 warning (<a class="reference external" href="https://github.com/napari/docs/pull/1223">docs#1223</a>)</p></li>
+<li><p>Replace ply file with self-hosted utah teapot (<a class="reference external" href="https://github.com/napari/docs/pull/1248">docs#1248</a>)</p></li>
 <li><p>Add CITATION.cff validation and re-order authors (with pre-commit) (<a class="reference external" href="https://github.com/napari/napari/pull/9155">#9155</a>)</p></li>
+<li><p>TYP: add type hints in <code class="docutils literal notranslate"><span class="pre">_layer_delegate.py</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9157">#9157</a>)</p></li>
 <li><p>TYP: add type hints in <code class="docutils literal notranslate"><span class="pre">_vispy/canvas.py</span></code> and <code class="docutils literal notranslate"><span class="pre">base.py</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9202">#9202</a>)</p></li>
 <li><p>fix(typing): annotate <code class="docutils literal notranslate"><span class="pre">napari/utils/key_bindings.py</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9253">#9253</a>)</p></li>
 <li><p>TYP: add type hints in <code class="docutils literal notranslate"><span class="pre">_multiscale_data.py</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9549">#9549</a>)</p></li>
 <li><p>Update tox configuration to simplify testing against other packages (<a class="reference external" href="https://github.com/napari/napari/pull/9555">#9555</a>)</p></li>
+<li><p>Move reporting of synchronization of bot repository to a separate job (<a class="reference external" href="https://github.com/napari/napari/pull/9595">#9595</a>)</p></li>
 <li><p>TYP: add type hints in <code class="docutils literal notranslate"><span class="pre">qt_scrollbar.py</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9654">#9654</a>)</p></li>
 <li><p>TYP: add type hints in <code class="docutils literal notranslate"><span class="pre">qt_highlight_preview.py</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9657">#9657</a>)</p></li>
+<li><p>TYP: add type hints in <code class="docutils literal notranslate"><span class="pre">viewer.py</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9677">#9677</a>)</p></li>
 <li><p>TYP: add type hints in <code class="docutils literal notranslate"><span class="pre">view_layers.py</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9679">#9679</a>)</p></li>
 <li><p>Add timeout to –pre tests (<a class="reference external" href="https://github.com/napari/napari/pull/9711">#9711</a>)</p></li>
+<li><p>TYP: add type hints in <code class="docutils literal notranslate"><span class="pre">migrations.py</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9714">#9714</a>)</p></li>
 <li><p>TYP: add type hints in <code class="docutils literal notranslate"><span class="pre">geometry.py</span></code> and <code class="docutils literal notranslate"><span class="pre">_typed.py</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9716">#9716</a>)</p></li>
 <li><p>Update bug report template to contain more recent version of <code class="docutils literal notranslate"><span class="pre">napari</span> <span class="pre">--info</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9721">#9721</a>)</p></li>
 <li><p>chore: remove superseded code (<a class="reference external" href="https://github.com/napari/napari/pull/9769">#9769</a>)</p></li>
 <li><p>TYP: add reusable Vector1D/Matrix2D type aliases (<a class="reference external" href="https://github.com/napari/napari/pull/9782">#9782</a>)</p></li>
 <li><p>Remove unused grid_points_in_poly function (<a class="reference external" href="https://github.com/napari/napari/pull/9802">#9802</a>)</p></li>
 <li><p>ci: default toxworkdir to {toxinidir}/.tox (<a class="reference external" href="https://github.com/napari/napari/pull/9826">#9826</a>)</p></li>
-<li><p>ci(dependabot): bump the actions group across 1 directory with 9 updates (<a class="reference external" href="https://github.com/napari/napari/pull/9843">#9843</a>)</p></li>
-<li><p>Update <code class="docutils literal notranslate"><span class="pre">hypothesis</span></code>, <code class="docutils literal notranslate"><span class="pre">ipython</span></code>, <code class="docutils literal notranslate"><span class="pre">npe2</span></code>, <code class="docutils literal notranslate"><span class="pre">platformdirs</span></code>, <code class="docutils literal notranslate"><span class="pre">pydantic</span></code>, <code class="docutils literal notranslate"><span class="pre">pydantic-settings</span></code>, <code class="docutils literal notranslate"><span class="pre">pyqt6</span></code>, <code class="docutils literal notranslate"><span class="pre">pyqt6-qt6</span></code>, <code class="docutils literal notranslate"><span class="pre">pytest</span></code>, <code class="docutils literal notranslate"><span class="pre">superqt</span></code>, <code class="docutils literal notranslate"><span class="pre">tensorstore</span></code>, <code class="docutils literal notranslate"><span class="pre">virtualenv</span></code>, <code class="docutils literal notranslate"><span class="pre">wrapt</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9844">#9844</a>)</p></li>
+<li><p>MAINT, DX: Add first contribution bot (<a class="reference external" href="https://github.com/napari/napari/pull/9841">#9841</a>)</p></li>
 <li><p>Block <code class="docutils literal notranslate"><span class="pre">tox</span></code> 4.67.5 for pre tests to make it working (<a class="reference external" href="https://github.com/napari/napari/pull/9846">#9846</a>)</p></li>
 <li><p>Enable stacktrace, disable graphviz in <code class="docutils literal notranslate"><span class="pre">--pre</span></code> tests (<a class="reference external" href="https://github.com/napari/napari/pull/9847">#9847</a>)</p></li>
-<li><p>[pre-commit.ci] pre-commit autoupdate (<a class="reference external" href="https://github.com/napari/napari/pull/9851">#9851</a>)</p></li>
 <li><p>Speed up test suite: gc.freeze, cached builtins manifest, no sleeps in label color tests (<a class="reference external" href="https://github.com/napari/napari/pull/9854">#9854</a>)</p></li>
 <li><p>Fix deadlock between slicing thread and main thread on PySide6 (<a class="reference external" href="https://github.com/napari/napari/pull/9856">#9856</a>)</p></li>
+<li><p>Import napari packages from the installed package in tests (<a class="reference external" href="https://github.com/napari/napari/pull/9867">#9867</a>)</p></li>
 <li><p>Fail quicker at end of test sections on CI (<a class="reference external" href="https://github.com/napari/napari/pull/9868">#9868</a>)</p></li>
 <li><p>Use <code class="docutils literal notranslate"><span class="pre">_QtMainWindow</span></code> instead of <code class="docutils literal notranslate"><span class="pre">ensure_main_thread</span></code> for <code class="docutils literal notranslate"><span class="pre">Notification</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9871">#9871</a>)</p></li>
-<li><p>Update <code class="docutils literal notranslate"><span class="pre">coverage</span></code>, <code class="docutils literal notranslate"><span class="pre">hypothesis</span></code>, <code class="docutils literal notranslate"><span class="pre">ipython</span></code>, <code class="docutils literal notranslate"><span class="pre">npe2</span></code>, <code class="docutils literal notranslate"><span class="pre">pandas</span></code>, <code class="docutils literal notranslate"><span class="pre">platformdirs</span></code>, <code class="docutils literal notranslate"><span class="pre">pydantic</span></code>, <code class="docutils literal notranslate"><span class="pre">tifffile</span></code>, <code class="docutils literal notranslate"><span class="pre">virtualenv</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9873">#9873</a>)</p></li>
-<li><p>[pre-commit.ci] pre-commit autoupdate (<a class="reference external" href="https://github.com/napari/napari/pull/9877">#9877</a>)</p></li>
 <li><p>Update the comment in <code class="docutils literal notranslate"><span class="pre">VispyCanvas.screenshot()</span></code> to reflect current state (<a class="reference external" href="https://github.com/napari/napari/pull/9878">#9878</a>)</p></li>
 <li><p>Remove stubgen from napari workflow, fix type annotation and naming of helpers (<a class="reference external" href="https://github.com/napari/napari/pull/9879">#9879</a>)</p></li>
 <li><p>Fix flaky test_play_button and abort when closing a playing QtDims (<a class="reference external" href="https://github.com/napari/napari/pull/9885">#9885</a>)</p></li>
@@ -1010,8 +1031,7 @@ rendering), and the scientific Python stack (numpy, scipy).</p>
 <li><p>Silence SC2016 for the git credential helper in upgrade_test_constraints (<a class="reference external" href="https://github.com/napari/napari/pull/9896">#9896</a>)</p></li>
 <li><p>Fix missing f-prefix in git diff error message of <code class="docutils literal notranslate"><span class="pre">check_updated_packages</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9899">#9899</a>)</p></li>
 <li><p>Use PySide6-Essentials instead of the PySide6 metapackage (<a class="reference external" href="https://github.com/napari/napari/pull/9905">#9905</a>)</p></li>
-<li><p>[pre-commit.ci] pre-commit autoupdate (<a class="reference external" href="https://github.com/napari/napari/pull/9909">#9909</a>)</p></li>
-<li><p>[perf] Labels: Use layer.data.dtype instead of materializing lazy arrays in get_dtype (<a class="reference external" href="https://github.com/napari/napari/pull/9912">#9912</a>)</p></li>
+<li><p>Fix zizmor alerts that do not conflict with actionlint (<a class="reference external" href="https://github.com/napari/napari/pull/9919">#9919</a>)</p></li>
 <li><p>Remove unused unit registry accessor (<a class="reference external" href="https://github.com/napari/napari/pull/9920">#9920</a>)</p></li>
 <li><p>Configure uv to enforce numpy from wheel on python 3.14 (<a class="reference external" href="https://github.com/napari/napari/pull/9922">#9922</a>)</p></li>
 <li><p>Pin tox using constraints (<a class="reference external" href="https://github.com/napari/napari/pull/9929">#9929</a>)</p></li>
@@ -1020,52 +1040,99 @@ rendering), and the scientific Python stack (numpy, scipy).</p>
 <li><p>Fix type issue from merge (<a class="reference external" href="https://github.com/napari/napari/pull/9938">#9938</a>)</p></li>
 <li><p>Fix flaky crosshair screenshot test (<a class="reference external" href="https://github.com/napari/napari/pull/9941">#9941</a>)</p></li>
 <li><p>Update dependency constraints and fix pyrefly 1.5 errors (<a class="reference external" href="https://github.com/napari/napari/pull/9942">#9942</a>)</p></li>
+<li><p>Fetch plugin data from api.napari.org instead of npe2api.vercel.app (<a class="reference external" href="https://github.com/napari/napari/pull/9943">#9943</a>)</p></li>
+<li><p>Pin pre-commit hooks by hash instead of revision (<a class="reference external" href="https://github.com/napari/napari/pull/9948">#9948</a>)</p></li>
+<li><p>Move updating of pre-commit hooks to dependabot (<a class="reference external" href="https://github.com/napari/napari/pull/9949">#9949</a>)</p></li>
+<li><p>Fix remove unused helper function  _provide_qt_viewer_or_raise (<a class="reference external" href="https://github.com/napari/napari/pull/9953">#9953</a>)</p></li>
+<li><p>Replace actionlint with jactionlint (<a class="reference external" href="https://github.com/napari/napari/pull/9960">#9960</a>)</p></li>
+<li><p>MAINT, DX: Add triage bot to autoclose PRs (<a class="reference external" href="https://github.com/napari/napari/pull/9961">#9961</a>)</p></li>
+<li><p>Improve amip tests (<a class="reference external" href="https://github.com/napari/napari/pull/9963">#9963</a>)</p></li>
+<li><p>Mnt/Fix: pin minimum uv so that lock can solve (<a class="reference external" href="https://github.com/napari/napari/pull/9965">#9965</a>)</p></li>
+<li><p>Skip heavy CI for text-only and examples-only PRs (<a class="reference external" href="https://github.com/napari/napari/pull/9972">#9972</a>)</p></li>
+<li><p>Move Caroline Malin-Mayor to the core team section of CITATION.cff (<a class="reference external" href="https://github.com/napari/napari/pull/9983">#9983</a>)</p></li>
+<li><p>Exclude Qt 6.11.3 and 6.12.0 to prevent broken sliders (<a class="reference external" href="https://github.com/napari/napari/pull/9985">#9985</a>)</p></li>
+<li><p>TYP: Remove unused ignores in layer_delegate (<a class="reference external" href="https://github.com/napari/napari/pull/10033">#10033</a>)</p></li>
+<li><p>Block <code class="docutils literal notranslate"><span class="pre">docstring_parser==1.0.0a1</span></code> and clean denylist file  (<a class="reference external" href="https://github.com/napari/napari/pull/10035">#10035</a>)</p></li>
 </ul>
 </section>
+<section id="automated">
+<h2>Automated<a class="headerlink" href="#automated" title="Link to this heading">#</a></h2>
+<details>
+<summary>18 automated pull requests</summary>
+<ul class="simple">
+<li><p>[pre-commit.ci] pre-commit autoupdate (<a class="reference external" href="https://github.com/napari/docs/pull/1189">docs#1189</a>)</p></li>
+<li><p>ci(dependabot): bump the github-actions group with 4 updates (<a class="reference external" href="https://github.com/napari/docs/pull/1198">docs#1198</a>)</p></li>
+<li><p>[pre-commit.ci] pre-commit autoupdate (<a class="reference external" href="https://github.com/napari/docs/pull/1222">docs#1222</a>)</p></li>
+<li><p>[pre-commit.ci] pre-commit autoupdate (<a class="reference external" href="https://github.com/napari/docs/pull/1232">docs#1232</a>)</p></li>
+<li><p>ci(dependabot): bump napari/napari/.github/workflows/edit_pr_description.yml from 0.9.2 to 0.10.0 in the github-actions group (<a class="reference external" href="https://github.com/napari/docs/pull/1233">docs#1233</a>)</p></li>
+<li><p>[pre-commit.ci] pre-commit autoupdate (<a class="reference external" href="https://github.com/napari/docs/pull/1242">docs#1242</a>)</p></li>
+<li><p>[pre-commit.ci] pre-commit autoupdate (<a class="reference external" href="https://github.com/napari/docs/pull/1243">docs#1243</a>)</p></li>
+<li><p>ci(dependabot): bump the actions group across 1 directory with 9 updates (<a class="reference external" href="https://github.com/napari/napari/pull/9843">#9843</a>)</p></li>
+<li><p>Update <code class="docutils literal notranslate"><span class="pre">hypothesis</span></code>, <code class="docutils literal notranslate"><span class="pre">ipython</span></code>, <code class="docutils literal notranslate"><span class="pre">npe2</span></code>, <code class="docutils literal notranslate"><span class="pre">platformdirs</span></code>, <code class="docutils literal notranslate"><span class="pre">pydantic</span></code>, <code class="docutils literal notranslate"><span class="pre">pydantic-settings</span></code>, <code class="docutils literal notranslate"><span class="pre">pyqt6</span></code>, <code class="docutils literal notranslate"><span class="pre">pyqt6-qt6</span></code>, <code class="docutils literal notranslate"><span class="pre">pytest</span></code>, <code class="docutils literal notranslate"><span class="pre">superqt</span></code>, <code class="docutils literal notranslate"><span class="pre">tensorstore</span></code>, <code class="docutils literal notranslate"><span class="pre">virtualenv</span></code>, <code class="docutils literal notranslate"><span class="pre">wrapt</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9844">#9844</a>)</p></li>
+<li><p>[pre-commit.ci] pre-commit autoupdate (<a class="reference external" href="https://github.com/napari/napari/pull/9851">#9851</a>)</p></li>
+<li><p>Update <code class="docutils literal notranslate"><span class="pre">coverage</span></code>, <code class="docutils literal notranslate"><span class="pre">hypothesis</span></code>, <code class="docutils literal notranslate"><span class="pre">ipython</span></code>, <code class="docutils literal notranslate"><span class="pre">npe2</span></code>, <code class="docutils literal notranslate"><span class="pre">pandas</span></code>, <code class="docutils literal notranslate"><span class="pre">platformdirs</span></code>, <code class="docutils literal notranslate"><span class="pre">pydantic</span></code>, <code class="docutils literal notranslate"><span class="pre">tifffile</span></code>, <code class="docutils literal notranslate"><span class="pre">virtualenv</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9873">#9873</a>)</p></li>
+<li><p>[pre-commit.ci] pre-commit autoupdate (<a class="reference external" href="https://github.com/napari/napari/pull/9877">#9877</a>)</p></li>
+<li><p>[pre-commit.ci] pre-commit autoupdate (<a class="reference external" href="https://github.com/napari/napari/pull/9909">#9909</a>)</p></li>
+<li><p>[pre-commit.ci] pre-commit autoupdate (<a class="reference external" href="https://github.com/napari/napari/pull/9956">#9956</a>)</p></li>
+<li><p>Update <code class="docutils literal notranslate"><span class="pre">babel</span></code>, <code class="docutils literal notranslate"><span class="pre">coverage</span></code>, <code class="docutils literal notranslate"><span class="pre">dask</span></code>, <code class="docutils literal notranslate"><span class="pre">hypothesis</span></code>, <code class="docutils literal notranslate"><span class="pre">lxml</span></code>, <code class="docutils literal notranslate"><span class="pre">platformdirs</span></code>, <code class="docutils literal notranslate"><span class="pre">pyqt6-qt6</span></code>, <code class="docutils literal notranslate"><span class="pre">tensorstore</span></code>, <code class="docutils literal notranslate"><span class="pre">tifffile</span></code>, <code class="docutils literal notranslate"><span class="pre">virtualenv</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9975">#9975</a>)</p></li>
+<li><p>ci(dependabot): bump the actions group with 4 updates (<a class="reference external" href="https://github.com/napari/napari/pull/9984">#9984</a>)</p></li>
+<li><p>Update <code class="docutils literal notranslate"><span class="pre">hypothesis</span></code>, <code class="docutils literal notranslate"><span class="pre">pandas</span></code>, <code class="docutils literal notranslate"><span class="pre">pydantic-settings</span></code>, <code class="docutils literal notranslate"><span class="pre">virtualenv</span></code>, <code class="docutils literal notranslate"><span class="pre">xarray</span></code> (<a class="reference external" href="https://github.com/napari/napari/pull/9993">#9993</a>)</p></li>
+<li><p>[pre-commit.ci] pre-commit autoupdate (<a class="reference external" href="https://github.com/napari/napari/pull/10004">#10004</a>)</p></li>
+</ul>
+</details>
+</section>
 <section id="authors-added-to-this-release-alphabetical">
-<span id="20-authors-added-to-this-release-alphabetical"></span><h2>20 authors added to this release (alphabetical)<a class="headerlink" href="#authors-added-to-this-release-alphabetical" title="Link to this heading">#</a></h2>
+<span id="26-authors-added-to-this-release-alphabetical"></span><h2>26 authors added to this release (alphabetical)<a class="headerlink" href="#authors-added-to-this-release-alphabetical" title="Link to this heading">#</a></h2>
 <p>(+) denotes first-time contributors 🥳</p>
 <ul class="simple">
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=ghostiee-11">Aman kumar</a> - &#64;ghostiee-11</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=Aniketsy">Aniket</a> - &#64;Aniketsy</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=bnorthan">Brian Northan</a> - &#64;bnorthan +</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=carlosmariorr">Carlos Mario Rodriguez Reza</a> - &#64;carlosmariorr</p></li>
-<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=ClementCaporal">Clément Caporal</a> - &#64;ClementCaporal</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=ClementCaporal">Clément Caporal</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=ClementCaporal">docs</a>) - &#64;ClementCaporal</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=FelipeCybis">Felipe Cybis Pereira</a> - &#64;FelipeCybis</p></li>
-<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=Czaki">Grzegorz Bokota</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=Czaki">docs</a>)  - &#64;Czaki</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=Czaki">Grzegorz Bokota</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=Czaki">docs</a>) - &#64;Czaki</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/docs/commits?author=zelihaguven">Ilgın </a> - &#64;zelihaguven +</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=jacopoabramo">Jacopo Abramo</a> - &#64;jacopoabramo</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=jaesungkr">Jaesung Park</a> - &#64;jaesungkr +</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/docs/commits?author=jni">Juan Nunez-Iglesias</a> - &#64;jni</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=KallineB">KallineB</a> - &#64;KallineB +</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=lettyz3">lettyz3</a> - &#64;lettyz3</p></li>
-<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=brisvag">Lorenzo Gaifas</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=brisvag">docs</a>)  - &#64;brisvag</p></li>
-<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=lundybernard">Lundy Bernard</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=lundybernard">docs</a>)  - &#64;lundybernard</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=brisvag">Lorenzo Gaifas</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=brisvag">docs</a>) - &#64;brisvag</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=lundybernard">Lundy Bernard</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=lundybernard">docs</a>) - &#64;lundybernard</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=Lyinno">Lyinno</a> - &#64;Lyinno</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=mlaurabs">Maria Laura Soares</a> - &#64;mlaurabs +</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=matthiasschabel">Matthias Schabel</a> - &#64;matthiasschabel</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=melissawm">Melissa Weber Mendonça</a> - &#64;melissawm</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=omkar-334">Omkar Kabde</a> - &#64;omkar-334</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=psobolewskiPhD">Peter Sobolewski</a> - &#64;psobolewskiPhD</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=Shriraj1901">Shriraj Jadhav</a> - &#64;Shriraj1901 +</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=TheCreeperrr">Sparsh Vikas</a> - &#64;TheCreeperrr +</p></li>
-<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=TimMonko">Tim Monko</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=TimMonko">docs</a>)  - &#64;TimMonko</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=Suyash-Naik">Suyash Naik</a> - &#64;Suyash-Naik</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=TimMonko">Tim Monko</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=TimMonko">docs</a>) - &#64;TimMonko</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=i-ymka">ymka</a> - &#64;i-ymka</p></li>
 </ul>
 </section>
 <section id="reviewers-added-to-this-release-alphabetical">
-<span id="14-reviewers-added-to-this-release-alphabetical"></span><h2>14 reviewers added to this release (alphabetical)<a class="headerlink" href="#reviewers-added-to-this-release-alphabetical" title="Link to this heading">#</a></h2>
+<span id="16-reviewers-added-to-this-release-alphabetical"></span><h2>16 reviewers added to this release (alphabetical)<a class="headerlink" href="#reviewers-added-to-this-release-alphabetical" title="Link to this heading">#</a></h2>
 <p>(+) denotes first-time contributors 🥳</p>
 <ul class="simple">
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=ghostiee-11">Aman kumar</a> - &#64;ghostiee-11</p></li>
-<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=Aniketsy">Aniket</a> - &#64;Aniketsy</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=Aniketsy">Aniket</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=Aniketsy">docs</a>) - &#64;Aniketsy</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=aganders3">Ashley Anderson</a> - &#64;aganders3</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=carlosmariorr">Carlos Mario Rodriguez Reza</a> - &#64;carlosmariorr</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=ClementCaporal">Clément Caporal</a> - &#64;ClementCaporal</p></li>
-<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=Czaki">Grzegorz Bokota</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=Czaki">docs</a>)  - &#64;Czaki</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=Czaki">Grzegorz Bokota</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=Czaki">docs</a>) - &#64;Czaki</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/docs/commits?author=zelihaguven">Ilgın </a> - &#64;zelihaguven +</p></li>
-<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=jacopoabramo">Jacopo Abramo</a> - &#64;jacopoabramo</p></li>
-<li><p><a class="reference external" href="https://github.com/napari/docs/commits?author=jni">Juan Nunez-Iglesias</a> - &#64;jni</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=jacopoabramo">Jacopo Abramo</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=jacopoabramo">docs</a>) - &#64;jacopoabramo</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=jni">Juan Nunez-Iglesias</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=jni">docs</a>) - &#64;jni</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=lettyz3">lettyz3</a> - &#64;lettyz3</p></li>
-<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=brisvag">Lorenzo Gaifas</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=brisvag">docs</a>)  - &#64;brisvag</p></li>
-<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=lundybernard">Lundy Bernard</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=lundybernard">docs</a>)  - &#64;lundybernard +</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=brisvag">Lorenzo Gaifas</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=brisvag">docs</a>) - &#64;brisvag</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=lundybernard">Lundy Bernard</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=lundybernard">docs</a>) - &#64;lundybernard +</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=melissawm">Melissa Weber Mendonça</a> - &#64;melissawm</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=psobolewskiPhD">Peter Sobolewski</a> - &#64;psobolewskiPhD</p></li>
 <li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=TheCreeperrr">Sparsh Vikas</a> - &#64;TheCreeperrr +</p></li>
-<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=TimMonko">Tim Monko</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=TimMonko">docs</a>)  - &#64;TimMonko</p></li>
+<li><p><a class="reference external" href="https://github.com/napari/napari/commits?author=TimMonko">Tim Monko</a> (<a class="reference external" href="https://github.com/napari/docs/commits?author=TimMonko">docs</a>) - &#64;TimMonko</p></li>
 </ul>
 </section>
 </section>
@@ -1129,8 +1196,9 @@ rendering), and the scientific Python stack (numpy, scipy).</p>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#bug-fixes">Bug Fixes</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#documentation">Documentation</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#other-pull-requests">Other Pull Requests</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#authors-added-to-this-release-alphabetical">20 authors added to this release (alphabetical)</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reviewers-added-to-this-release-alphabetical">14 reviewers added to this release (alphabetical)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#automated">Automated</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#authors-added-to-this-release-alphabetical">26 authors added to this release (alphabetical)</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#reviewers-added-to-this-release-alphabetical">16 reviewers added to this release (alphabetical)</a></li>
 </ul>
   </nav></div>
 

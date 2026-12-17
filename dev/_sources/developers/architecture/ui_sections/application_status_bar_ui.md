@@ -70,13 +70,13 @@ napari/
 ├─_qt/
 │ ├─__init__.py
 │ ├─qt_main_window.py
-│ ├─widgets/
-│ │ ├─qt_progress_bar.py
-│ │ ├─qt_viewer_tour.py
-│ │ ├─qt_viewer_status_bar.py
-│ │ └─qt_command_palette.py
 │ ├─dialogs/
 │ │ └─qt_activity_dialog.py
+│ ├─widgets/
+│ │ ├─qt_command_palette.py
+│ │ ├─qt_viewer_tour.py
+│ │ ├─qt_progress_bar.py
+│ │ └─qt_viewer_status_bar.py
 │ └─threads/
 │   └─status_checker.py
 └─viewer.py

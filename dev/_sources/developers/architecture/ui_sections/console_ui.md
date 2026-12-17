@@ -75,9 +75,9 @@ napari/
 │ ├─widgets/
 │ │ └─qt_viewer_buttons.py
 │ └─qt_viewer.py
-├─viewer.py
 ├─utils/
 │ └─notifications.py
+├─viewer.py
 └─components/
   ├─viewer_model.py
   └─_viewer_key_bindings.py

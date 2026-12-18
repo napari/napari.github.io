@@ -236,57 +236,57 @@ graph LR
 ### Source code directory layout (related to modules inside `napari`)
 ```
 napari/
-├─_qt/
-│ ├─utils.py
-│ ├─qthreading.py
-│ ├─_qapp_model/
-│ │ ├─injection/
-│ │ │ ├─_qprocessors.py
-│ │ │ └─__init__.py
-│ │ └─qactions/
-│ │   ├─_debug.py
-│ │   └─__init__.py
-│ ├─layer_controls/
-│ │ └─__init__.py
-│ ├─qt_main_window.py
-│ ├─dialogs/
-│ │ └─__init__.py
-│ ├─widgets/
-│ │ ├─qt_scrollbar.py
-│ │ ├─qt_viewer_dock_widget.py
-│ │ ├─qt_spinbox.py
-│ │ ├─qt_dims_slider.py
-│ │ ├─qt_command_palette.py
-│ │ ├─qt_viewer_tour.py
-│ │ ├─qt_viewer_status_bar.py
-│ │ ├─qt_dims_sorter.py
-│ │ ├─qt_welcome.py
-│ │ ├─qt_viewer_buttons.py
-│ │ ├─qt_tooltip.py
-│ │ ├─qt_dims.py
-│ │ └─qt_mirrored_sliders_popup.py
-│ ├─qt_viewer.py
-│ ├─threads/
-│ │ ├─status_checker.py
-│ │ └─__init__.py
-│ └─containers/
-│   └─__init__.py
 ├─layers/
 │ └─__init__.py
-└─components/
-  ├─viewer_model.py
-  ├─overlays/
+├─components/
+│ ├─camera.py
+│ ├─_viewer_constants.py
+│ ├─canvas.py
+│ ├─scene.py
+│ ├─tooltip.py
+│ ├─_layer_slicer.py
+│ ├─layerlist.py
+│ ├─dims.py
+│ ├─_viewer_mouse_bindings.py
+│ ├─viewer_model.py
+│ ├─cursor.py
+│ ├─overlays/
+│ │ └─__init__.py
+│ ├─_viewer_key_bindings.py
+│ └─grid.py
+└─_qt/
+  ├─utils.py
+  ├─dialogs/
   │ └─__init__.py
-  ├─grid.py
-  ├─cursor.py
-  ├─_viewer_constants.py
-  ├─_viewer_key_bindings.py
-  ├─canvas.py
-  ├─layerlist.py
-  ├─_viewer_mouse_bindings.py
-  ├─dims.py
-  ├─tooltip.py
-  ├─_layer_slicer.py
-  ├─camera.py
-  └─scene.py
+  ├─qthreading.py
+  ├─_qapp_model/
+  │ ├─qactions/
+  │ │ ├─__init__.py
+  │ │ └─_debug.py
+  │ └─injection/
+  │   ├─__init__.py
+  │   └─_qprocessors.py
+  ├─layer_controls/
+  │ └─__init__.py
+  ├─widgets/
+  │ ├─qt_viewer_buttons.py
+  │ ├─qt_scrollbar.py
+  │ ├─qt_mirrored_sliders_popup.py
+  │ ├─qt_dims.py
+  │ ├─qt_tooltip.py
+  │ ├─qt_command_palette.py
+  │ ├─qt_dims_slider.py
+  │ ├─qt_viewer_dock_widget.py
+  │ ├─qt_viewer_tour.py
+  │ ├─qt_dims_sorter.py
+  │ ├─qt_viewer_status_bar.py
+  │ ├─qt_welcome.py
+  │ └─qt_spinbox.py
+  ├─qt_viewer.py
+  ├─containers/
+  │ └─__init__.py
+  ├─qt_main_window.py
+  └─threads/
+    ├─__init__.py
+    └─status_checker.py
 ```

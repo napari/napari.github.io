@@ -251,60 +251,60 @@ graph LR
 ### Source code directory layout (related to modules inside `napari`)
 ```
 napari/
-├─_qt/
-│ ├─utils.py
-│ ├─_qapp_model/
-│ │ ├─injection/
-│ │ │ ├─_qprocessors.py
-│ │ │ └─_qproviders.py
-│ │ ├─_menus.py
-│ │ └─qactions/
-│ │   ├─_debug.py
-│ │   ├─_help.py
-│ │   ├─_file.py
-│ │   ├─__init__.py
-│ │   └─_plugins.py
-│ ├─_qplugins/
-│ │ └─_qnpe2.py
-│ ├─qt_main_window.py
-│ ├─dialogs/
-│ │ ├─qt_notification.py
-│ │ ├─qt_reader_dialog.py
-│ │ ├─screenshot_dialog.py
-│ │ ├─qt_activity_dialog.py
-│ │ ├─confirm_close_dialog.py
-│ │ ├─qt_about.py
-│ │ ├─qt_modal.py
-│ │ └─preferences_dialog.py
-│ ├─widgets/
-│ │ ├─qt_scrollbar.py
-│ │ ├─qt_spinbox.py
-│ │ ├─qt_dims_slider.py
-│ │ ├─qt_font_size.py
-│ │ ├─qt_command_palette.py
-│ │ ├─qt_color_swatch.py
-│ │ ├─qt_extension2reader.py
-│ │ ├─qt_highlight_preview.py
-│ │ ├─qt_logger.py
-│ │ ├─qt_histogram.py
-│ │ ├─qt_viewer_tour.py
-│ │ ├─qt_histogram_content.py
-│ │ ├─qt_progress_bar.py
-│ │ ├─qt_viewer_status_bar.py
-│ │ ├─qt_dims_sorter.py
-│ │ ├─qt_tips.py
-│ │ ├─qt_tooltip.py
-│ │ ├─qt_dims.py
-│ │ └─qt_histogram_settings.py
-│ └─qt_viewer.py
-└─_vendor/
-  └─qt_json_builder/
-    ├─qt_jsonschema_form/
-    │ ├─signal.py
-    │ ├─utils.py
-    │ ├─form.py
-    │ ├─defaults.py
-    │ ├─__init__.py
-    │ └─widgets.py
-    └─__init__.py
+├─_vendor/
+│ └─qt_json_builder/
+│   ├─qt_jsonschema_form/
+│   │ ├─utils.py
+│   │ ├─defaults.py
+│   │ ├─__init__.py
+│   │ ├─form.py
+│   │ ├─widgets.py
+│   │ └─signal.py
+│   └─__init__.py
+└─_qt/
+  ├─utils.py
+  ├─_qplugins/
+  │ └─_qnpe2.py
+  ├─dialogs/
+  │ ├─confirm_close_dialog.py
+  │ ├─screenshot_dialog.py
+  │ ├─qt_activity_dialog.py
+  │ ├─qt_modal.py
+  │ ├─qt_notification.py
+  │ ├─qt_about.py
+  │ ├─qt_reader_dialog.py
+  │ └─preferences_dialog.py
+  ├─_qapp_model/
+  │ ├─qactions/
+  │ │ ├─_file.py
+  │ │ ├─_plugins.py
+  │ │ ├─__init__.py
+  │ │ ├─_debug.py
+  │ │ └─_help.py
+  │ ├─_menus.py
+  │ └─injection/
+  │   ├─_qprocessors.py
+  │   └─_qproviders.py
+  ├─widgets/
+  │ ├─qt_scrollbar.py
+  │ ├─qt_color_swatch.py
+  │ ├─qt_tips.py
+  │ ├─qt_dims.py
+  │ ├─qt_histogram.py
+  │ ├─qt_tooltip.py
+  │ ├─qt_command_palette.py
+  │ ├─qt_highlight_preview.py
+  │ ├─qt_dims_slider.py
+  │ ├─qt_viewer_tour.py
+  │ ├─qt_font_size.py
+  │ ├─qt_dims_sorter.py
+  │ ├─qt_viewer_status_bar.py
+  │ ├─qt_histogram_settings.py
+  │ ├─qt_logger.py
+  │ ├─qt_spinbox.py
+  │ ├─qt_progress_bar.py
+  │ ├─qt_histogram_content.py
+  │ └─qt_extension2reader.py
+  ├─qt_viewer.py
+  └─qt_main_window.py
 ```

@@ -170,38 +170,38 @@ graph LR
 ### Source code directory layout (related to modules inside `napari`)
 ```
 napari/
-├─_qt/
-│ ├─qthreading.py
-│ ├─_qapp_model/
-│ │ ├─injection/
-│ │ │ ├─_qprocessors.py
-│ │ │ └─_qproviders.py
-│ │ └─qactions/
-│ │   ├─_debug.py
-│ │   ├─_help.py
-│ │   ├─_file.py
-│ │   ├─_view.py
-│ │   ├─_window.py
-│ │   ├─_layerlist_context.py
-│ │   ├─__init__.py
-│ │   ├─_plugins.py
-│ │   ├─_layers_actions.py
-│ │   └─_toggle_action.py
-│ ├─__init__.py
-│ ├─qt_main_window.py
-│ ├─dialogs/
-│ │ ├─qt_reader_dialog.py
-│ │ ├─screenshot_dialog.py
-│ │ ├─confirm_close_dialog.py
-│ │ ├─qt_about.py
-│ │ ├─qt_modal.py
-│ │ └─preferences_dialog.py
-│ ├─widgets/
-│ │ ├─qt_command_palette.py
-│ │ ├─qt_logger.py
-│ │ ├─qt_viewer_tour.py
-│ │ ├─qt_viewer_buttons.py
-│ │ └─qt_tips.py
-│ └─qt_viewer.py
-└─viewer.py
+├─viewer.py
+└─_qt/
+  ├─dialogs/
+  │ ├─confirm_close_dialog.py
+  │ ├─screenshot_dialog.py
+  │ ├─qt_modal.py
+  │ ├─qt_about.py
+  │ ├─qt_reader_dialog.py
+  │ └─preferences_dialog.py
+  ├─qthreading.py
+  ├─__init__.py
+  ├─_qapp_model/
+  │ ├─qactions/
+  │ │ ├─_layers_actions.py
+  │ │ ├─_toggle_action.py
+  │ │ ├─_file.py
+  │ │ ├─_plugins.py
+  │ │ ├─__init__.py
+  │ │ ├─_layerlist_context.py
+  │ │ ├─_debug.py
+  │ │ ├─_view.py
+  │ │ ├─_window.py
+  │ │ └─_help.py
+  │ └─injection/
+  │   ├─_qprocessors.py
+  │   └─_qproviders.py
+  ├─widgets/
+  │ ├─qt_viewer_buttons.py
+  │ ├─qt_tips.py
+  │ ├─qt_command_palette.py
+  │ ├─qt_viewer_tour.py
+  │ └─qt_logger.py
+  ├─qt_viewer.py
+  └─qt_main_window.py
 ```

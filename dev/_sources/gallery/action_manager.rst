@@ -34,9 +34,9 @@ Action manager
     application, not part of the napari viewer model. If your use case
     requires access to qt_viewer, please open an issue to discuss.
       layer_buttons = viewer.window.qt_viewer.layerButtons
-    calling <function bind_button at 0x7f28a017dd00>
-    calling <function register_action at 0x7f28a017c720>
-    calling <function bind_shortcut at 0x7f28a017e520>
+    calling <function bind_button at 0x7ff3d0d48a40>
+    calling <function bind_shortcut at 0x7ff3d0d4a200>
+    calling <function register_action at 0x7ff3d0d48ae0>
 
 
 

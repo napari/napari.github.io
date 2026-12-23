@@ -116,7 +116,7 @@ Main application settings.
 * <small>Environmental variable: `NAPARI_APPLICATION_DASK`</small>
 * <small>Type: `<class 'napari.settings._application.DaskSettings'>`</small>
 
-* <small>Default: `DaskSettings(enabled=True, cache=4.189590528)`.</small>
+* <small>Default: `DaskSettings(enabled=True, cache=4.18958848)`.</small>
 
 
 
@@ -527,84 +527,84 @@ Shortcut settings.
 
 | Action | Shortcut |
 |--------|----------|
-| napari:toggle_console_visibility | [<KeyBinding at 0x7fd8f4d0caa0: Ctrl+Shift+C>] |
-| napari:toggle_ndisplay | [<KeyBinding at 0x7fd8f4d0e600: Ctrl+Y>] |
-| napari:toggle_theme | [<KeyBinding at 0x7fd8f4d0d430: Ctrl+Shift+T>] |
-| napari:reset_view | [<KeyBinding at 0x7fd8f4d0e270: Ctrl+R>] |
-| napari:delete_selected_layers | [<KeyBinding at 0x7fd8f4d0c830: Ctrl+Delete>, <KeyBinding at 0x7fd8f4d0fa40: Ctrl+Backspace>] |
-| napari:show_shortcuts | [<KeyBinding at 0x7fd8f4d0e2a0: Ctrl+Alt+/>] |
-| napari:increment_dims_left | [<KeyBinding at 0x7fd8f4d0daf0: Left>] |
-| napari:increment_dims_right | [<KeyBinding at 0x7fd8f4d0de50: Right>] |
-| napari:focus_axes_up | [<KeyBinding at 0x7fd8f4d0e240: Alt+Up>] |
-| napari:focus_axes_down | [<KeyBinding at 0x7fd8f4db4ad0: Alt+Down>] |
-| napari:roll_axes | [<KeyBinding at 0x7fd8f4db6210: Ctrl+E>] |
-| napari:transpose_axes | [<KeyBinding at 0x7fd8f4db62a0: Ctrl+T>] |
-| napari:rotate_layers | [<KeyBinding at 0x7fd8f4db6660: Ctrl+Alt+T>] |
-| napari:toggle_grid | [<KeyBinding at 0x7fd8f4db63f0: Ctrl+G>] |
-| napari:toggle_selected_visibility | [<KeyBinding at 0x7fd8f4db8470: V>] |
-| napari:toggle_unselected_visibility | [<KeyBinding at 0x7fd8f4db88c0: Shift+V>] |
-| napari:select_layer_above | [<KeyBinding at 0x7fd8f4db8920: Ctrl+Up>] |
-| napari:select_layer_below | [<KeyBinding at 0x7fd8f4db8980: Ctrl+Down>] |
-| napari:show_only_layer_above | [<KeyBinding at 0x7fd8f4db89e0: Shift+Alt+Up>] |
-| napari:show_only_layer_below | [<KeyBinding at 0x7fd8f4db8a40: Shift+Alt+Down>] |
-| napari:hold_for_pan_zoom | [<KeyBinding at 0x7fd8f4db8aa0: Space>] |
-| napari:activate_labels_erase_mode | [<KeyBinding at 0x7fd8f4db8b00: 1>, <KeyBinding at 0x7fd8f4d163c0: E>] |
-| napari:activate_labels_paint_mode | [<KeyBinding at 0x7fd8f4db60f0: 2>, <KeyBinding at 0x7fd8f4db5f70: P>] |
-| napari:activate_labels_polygon_mode | [<KeyBinding at 0x7fd8f4db5fd0: 3>] |
-| napari:activate_labels_fill_mode | [<KeyBinding at 0x7fd8f4db5e50: 4>, <KeyBinding at 0x7fd8f4db5eb0: F>] |
-| napari:activate_labels_picker_mode | [<KeyBinding at 0x7fd8f4db5d30: 5>, <KeyBinding at 0x7fd8f4db5d90: L>] |
-| napari:activate_labels_pan_zoom_mode | [<KeyBinding at 0x7fd8f4db5c10: 6>, <KeyBinding at 0x7fd8f4db5c70: Z>] |
-| napari:activate_labels_transform_mode | [<KeyBinding at 0x7fd8f4db5af0: 7>] |
-| napari:new_label | [<KeyBinding at 0x7fd8f4db5b50: M>] |
-| napari:swap_selected_and_background_labels | [<KeyBinding at 0x7fd8f4db59d0: X>] |
-| napari:decrease_label_id | [<KeyBinding at 0x7fd8f4db5a30: ->] |
-| napari:increase_label_id | [<KeyBinding at 0x7fd8f4db58b0: =>] |
-| napari:decrease_brush_size | [<KeyBinding at 0x7fd8f4db5910: [>] |
-| napari:increase_brush_size | [<KeyBinding at 0x7fd8f4db5790: ]>] |
-| napari:toggle_preserve_labels | [<KeyBinding at 0x7fd8f4db57f0: B>] |
-| napari:reset_polygon | [<KeyBinding at 0x7fd8f4db5670: Escape>] |
-| napari:complete_polygon | [<KeyBinding at 0x7fd8f4db56d0: Enter>] |
-| napari:activate_points_add_mode | [<KeyBinding at 0x7fd8f4db54f0: 2>, <KeyBinding at 0x7fd8f4db55b0: P>] |
-| napari:activate_points_select_mode | [<KeyBinding at 0x7fd8f4db53a0: 3>, <KeyBinding at 0x7fd8f4db5460: S>] |
-| napari:activate_points_pan_zoom_mode | [<KeyBinding at 0x7fd8f4db4d40: 4>, <KeyBinding at 0x7fd8f4db5310: Z>] |
-| napari:activate_points_transform_mode | [<KeyBinding at 0x7fd8f4db51c0: 5>] |
-| napari:select_all_in_slice | [<KeyBinding at 0x7fd8f4db5220: A>] |
-| napari:select_append_all_in_slice | [<KeyBinding at 0x7fd8f4db50a0: Shift+A>] |
-| napari:select_all_data | [<KeyBinding at 0x7fd8f4db5100: Ctrl+A>] |
-| napari:delete_selected_points | [<KeyBinding at 0x7fd8f4db4f80: 1>, <KeyBinding at 0x7fd8f4db4fe0: Delete>, <KeyBinding at 0x7fd8f4db4e60: Backspace>] |
-| napari:activate_add_rectangle_mode | [<KeyBinding at 0x7fd8f4db4ec0: R>] |
-| napari:activate_add_ellipse_mode | [<KeyBinding at 0x7fd8f4db4d70: E>] |
-| napari:activate_add_line_mode | [<KeyBinding at 0x7fd8f4db4da0: L>] |
-| napari:activate_add_path_mode | [<KeyBinding at 0x7fd8f4db4bf0: T>] |
-| napari:activate_add_polyline_mode | [<KeyBinding at 0x7fd8f4db4c50: Shift+L>] |
-| napari:activate_add_polygon_mode | [<KeyBinding at 0x7fd8f4db4b30: P>] |
-| napari:activate_add_polygon_lasso_mode | [<KeyBinding at 0x7fd8f4db4b90: Shift+P>] |
-| napari:activate_direct_mode | [<KeyBinding at 0x7fd8f4d0e330: 4>, <KeyBinding at 0x7fd8f4d0d4c0: D>] |
-| napari:activate_select_mode | [<KeyBinding at 0x7fd8f606a4e0: 5>, <KeyBinding at 0x7fd8f60685c0: S>] |
-| napari:activate_shapes_pan_zoom_mode | [<KeyBinding at 0x7fd8f606bfe0: 6>, <KeyBinding at 0x7fd8f605dca0: Z>] |
-| napari:activate_shapes_transform_mode | [<KeyBinding at 0x7fd8f4dabc50: 7>] |
-| napari:activate_vertex_insert_mode | [<KeyBinding at 0x7fd8f7714230: 2>, <KeyBinding at 0x7fd8f4db8b60: I>] |
-| napari:activate_vertex_remove_mode | [<KeyBinding at 0x7fd8f4db8bc0: 1>, <KeyBinding at 0x7fd8f4db8c20: X>] |
-| napari:copy_selected_shapes | [<KeyBinding at 0x7fd8f4db8c80: Ctrl+C>] |
-| napari:paste_shape | [<KeyBinding at 0x7fd8f4db8ce0: Ctrl+V>] |
-| napari:move_shapes_selection_to_front | [<KeyBinding at 0x7fd8f4db8d40: F>] |
-| napari:move_shapes_selection_to_back | [<KeyBinding at 0x7fd8f4db8da0: B>] |
-| napari:select_shapes_in_slice | [<KeyBinding at 0x7fd8f4db8e00: A>, <KeyBinding at 0x7fd8f4db8e60: Ctrl+A>] |
-| napari:delete_selected_shapes | [<KeyBinding at 0x7fd8f4db8ec0: 3>, <KeyBinding at 0x7fd8f4db8f20: Delete>, <KeyBinding at 0x7fd8f4db8f80: Backspace>] |
-| napari:finish_drawing_shape | [<KeyBinding at 0x7fd8f4db8fe0: Enter>, <KeyBinding at 0x7fd8f4db9040: Escape>] |
-| napari:orient_plane_normal_along_x | [<KeyBinding at 0x7fd8f4db90a0: X>] |
-| napari:orient_plane_normal_along_y | [<KeyBinding at 0x7fd8f4db9100: Y>] |
-| napari:orient_plane_normal_along_z | [<KeyBinding at 0x7fd8f4db9160: Z>] |
-| napari:orient_plane_normal_along_view_direction | [<KeyBinding at 0x7fd8f4db91c0: O>] |
-| napari:auto_contrast_once | [<KeyBinding at 0x7fd8f4db9220: C>] |
-| napari:activate_image_pan_zoom_mode | [<KeyBinding at 0x7fd8f4db9280: 1>] |
-| napari:activate_image_transform_mode | [<KeyBinding at 0x7fd8f4db92e0: 2>] |
-| napari:activate_vectors_pan_zoom_mode | [<KeyBinding at 0x7fd8f4db9340: 1>] |
-| napari:activate_vectors_transform_mode | [<KeyBinding at 0x7fd8f4db93a0: 2>] |
-| napari:activate_tracks_pan_zoom_mode | [<KeyBinding at 0x7fd8f4db9400: 1>] |
-| napari:activate_tracks_transform_mode | [<KeyBinding at 0x7fd8f4db9460: 2>] |
-| napari:activate_surface_pan_zoom_mode | [<KeyBinding at 0x7fd8f4db94c0: 1>] |
-| napari:activate_surface_transform_mode | [<KeyBinding at 0x7fd8f4db9520: 2>] |
+| napari:toggle_console_visibility | [<KeyBinding at 0x7f793098fa70: Ctrl+Shift+C>] |
+| napari:toggle_ndisplay | [<KeyBinding at 0x7f793098ff20: Ctrl+Y>] |
+| napari:toggle_theme | [<KeyBinding at 0x7f79308f2b40: Ctrl+Shift+T>] |
+| napari:reset_view | [<KeyBinding at 0x7f79308f0d10: Ctrl+R>] |
+| napari:delete_selected_layers | [<KeyBinding at 0x7f79308f24e0: Ctrl+Delete>, <KeyBinding at 0x7f79308f1370: Ctrl+Backspace>] |
+| napari:show_shortcuts | [<KeyBinding at 0x7f79308f3c80: Ctrl+Alt+/>] |
+| napari:increment_dims_left | [<KeyBinding at 0x7f7930999910: Left>] |
+| napari:increment_dims_right | [<KeyBinding at 0x7f79309999a0: Right>] |
+| napari:focus_axes_up | [<KeyBinding at 0x7f79309999d0: Alt+Up>] |
+| napari:focus_axes_down | [<KeyBinding at 0x7f7930999a30: Alt+Down>] |
+| napari:roll_axes | [<KeyBinding at 0x7f7930999ac0: Ctrl+E>] |
+| napari:transpose_axes | [<KeyBinding at 0x7f7930999b20: Ctrl+T>] |
+| napari:rotate_layers | [<KeyBinding at 0x7f7930999b80: Ctrl+Alt+T>] |
+| napari:toggle_grid | [<KeyBinding at 0x7f7930999be0: Ctrl+G>] |
+| napari:toggle_selected_visibility | [<KeyBinding at 0x7f7930999c40: V>] |
+| napari:toggle_unselected_visibility | [<KeyBinding at 0x7f7930999ca0: Shift+V>] |
+| napari:select_layer_above | [<KeyBinding at 0x7f7930999d00: Ctrl+Up>] |
+| napari:select_layer_below | [<KeyBinding at 0x7f7930999d60: Ctrl+Down>] |
+| napari:show_only_layer_above | [<KeyBinding at 0x7f7930999dc0: Shift+Alt+Up>] |
+| napari:show_only_layer_below | [<KeyBinding at 0x7f7930999e20: Shift+Alt+Down>] |
+| napari:hold_for_pan_zoom | [<KeyBinding at 0x7f7930999e80: Space>] |
+| napari:activate_labels_erase_mode | [<KeyBinding at 0x7f7930999ee0: 1>, <KeyBinding at 0x7f793337abd0: E>] |
+| napari:activate_labels_paint_mode | [<KeyBinding at 0x7f79308f0f50: 2>, <KeyBinding at 0x7f79308f20c0: P>] |
+| napari:activate_labels_polygon_mode | [<KeyBinding at 0x7f79309975f0: 3>] |
+| napari:activate_labels_fill_mode | [<KeyBinding at 0x7f7930997230: 4>, <KeyBinding at 0x7f7930997110: F>] |
+| napari:activate_labels_picker_mode | [<KeyBinding at 0x7f7930997170: 5>, <KeyBinding at 0x7f7930996ff0: L>] |
+| napari:activate_labels_pan_zoom_mode | [<KeyBinding at 0x7f7930997050: 6>, <KeyBinding at 0x7f7930996ed0: Z>] |
+| napari:activate_labels_transform_mode | [<KeyBinding at 0x7f7930996f30: 7>] |
+| napari:new_label | [<KeyBinding at 0x7f7930996db0: M>] |
+| napari:swap_selected_and_background_labels | [<KeyBinding at 0x7f7930996e10: X>] |
+| napari:decrease_label_id | [<KeyBinding at 0x7f7930996c90: ->] |
+| napari:increase_label_id | [<KeyBinding at 0x7f7930996cf0: =>] |
+| napari:decrease_brush_size | [<KeyBinding at 0x7f7930996b70: [>] |
+| napari:increase_brush_size | [<KeyBinding at 0x7f7930996bd0: ]>] |
+| napari:toggle_preserve_labels | [<KeyBinding at 0x7f7930996a50: B>] |
+| napari:reset_polygon | [<KeyBinding at 0x7f7930996ab0: Escape>] |
+| napari:complete_polygon | [<KeyBinding at 0x7f79309968d0: Enter>] |
+| napari:activate_points_add_mode | [<KeyBinding at 0x7f7930996990: 2>, <KeyBinding at 0x7f7930996780: P>] |
+| napari:activate_points_select_mode | [<KeyBinding at 0x7f7930996840: 3>, <KeyBinding at 0x7f7930996120: S>] |
+| napari:activate_points_pan_zoom_mode | [<KeyBinding at 0x7f79309966f0: 4>, <KeyBinding at 0x7f79309965a0: Z>] |
+| napari:activate_points_transform_mode | [<KeyBinding at 0x7f7930996600: 5>] |
+| napari:select_all_in_slice | [<KeyBinding at 0x7f7930996480: A>] |
+| napari:select_append_all_in_slice | [<KeyBinding at 0x7f79309964e0: Shift+A>] |
+| napari:select_all_data | [<KeyBinding at 0x7f7930996360: Ctrl+A>] |
+| napari:delete_selected_points | [<KeyBinding at 0x7f79309963c0: 1>, <KeyBinding at 0x7f7930996240: Delete>, <KeyBinding at 0x7f79309962a0: Backspace>] |
+| napari:activate_add_rectangle_mode | [<KeyBinding at 0x7f7930996150: R>] |
+| napari:activate_add_ellipse_mode | [<KeyBinding at 0x7f7930996180: E>] |
+| napari:activate_add_line_mode | [<KeyBinding at 0x7f7930995fd0: L>] |
+| napari:activate_add_path_mode | [<KeyBinding at 0x7f7930996030: T>] |
+| napari:activate_add_polyline_mode | [<KeyBinding at 0x7f7930995a60: Shift+L>] |
+| napari:activate_add_polygon_mode | [<KeyBinding at 0x7f7930995220: P>] |
+| napari:activate_add_polygon_lasso_mode | [<KeyBinding at 0x7f7930995ee0: Shift+P>] |
+| napari:activate_direct_mode | [<KeyBinding at 0x7f793098fbc0: 4>, <KeyBinding at 0x7f793098ff80: D>] |
+| napari:activate_select_mode | [<KeyBinding at 0x7f79308f9130: 5>, <KeyBinding at 0x7f7930984d40: S>] |
+| napari:activate_shapes_pan_zoom_mode | [<KeyBinding at 0x7f7930999820: 6>, <KeyBinding at 0x7f7930999880: Z>] |
+| napari:activate_shapes_transform_mode | [<KeyBinding at 0x7f79309988c0: 7>] |
+| napari:activate_vertex_insert_mode | [<KeyBinding at 0x7f7930998d10: 2>, <KeyBinding at 0x7f7930999f40: I>] |
+| napari:activate_vertex_remove_mode | [<KeyBinding at 0x7f7930999fa0: 1>, <KeyBinding at 0x7f793099a000: X>] |
+| napari:copy_selected_shapes | [<KeyBinding at 0x7f793099a060: Ctrl+C>] |
+| napari:paste_shape | [<KeyBinding at 0x7f793099a0c0: Ctrl+V>] |
+| napari:move_shapes_selection_to_front | [<KeyBinding at 0x7f793099a120: F>] |
+| napari:move_shapes_selection_to_back | [<KeyBinding at 0x7f793099a180: B>] |
+| napari:select_shapes_in_slice | [<KeyBinding at 0x7f793099a1e0: A>, <KeyBinding at 0x7f793099a240: Ctrl+A>] |
+| napari:delete_selected_shapes | [<KeyBinding at 0x7f793099a2a0: 3>, <KeyBinding at 0x7f793099a300: Delete>, <KeyBinding at 0x7f793099a360: Backspace>] |
+| napari:finish_drawing_shape | [<KeyBinding at 0x7f793099a3c0: Enter>, <KeyBinding at 0x7f793099a420: Escape>] |
+| napari:orient_plane_normal_along_x | [<KeyBinding at 0x7f793099a480: X>] |
+| napari:orient_plane_normal_along_y | [<KeyBinding at 0x7f793099a4e0: Y>] |
+| napari:orient_plane_normal_along_z | [<KeyBinding at 0x7f793099a540: Z>] |
+| napari:orient_plane_normal_along_view_direction | [<KeyBinding at 0x7f793099a5a0: O>] |
+| napari:auto_contrast_once | [<KeyBinding at 0x7f793099a600: C>] |
+| napari:activate_image_pan_zoom_mode | [<KeyBinding at 0x7f793099a660: 1>] |
+| napari:activate_image_transform_mode | [<KeyBinding at 0x7f793099a6c0: 2>] |
+| napari:activate_vectors_pan_zoom_mode | [<KeyBinding at 0x7f793099a720: 1>] |
+| napari:activate_vectors_transform_mode | [<KeyBinding at 0x7f793099a780: 2>] |
+| napari:activate_tracks_pan_zoom_mode | [<KeyBinding at 0x7f793099a7e0: 1>] |
+| napari:activate_tracks_transform_mode | [<KeyBinding at 0x7f793099a840: 2>] |
+| napari:activate_surface_pan_zoom_mode | [<KeyBinding at 0x7f793099a8a0: 1>] |
+| napari:activate_surface_transform_mode | [<KeyBinding at 0x7f793099a900: 2>] |
 
 
 

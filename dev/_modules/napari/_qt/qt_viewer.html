@@ -45,7 +45,7 @@
   <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
 <link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
-    <script src="../../../_static/documentation_options.js?v=e9ac179b"></script>
+    <script src="../../../_static/documentation_options.js?v=13b5a9ae"></script>
     <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -1057,9 +1057,6 @@ window.runMermaid = runMermaid;</script>
         <span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">_layer_slicer</span><span class="o">.</span><span class="n">events</span><span class="o">.</span><span class="n">ready</span><span class="o">.</span><span class="n">connect</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_emit_slice_ready</span><span class="p">)</span>
 
         <span class="bp">self</span><span class="o">.</span><span class="n">_on_active_change</span><span class="p">()</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">layers</span><span class="o">.</span><span class="n">events</span><span class="o">.</span><span class="n">inserted</span><span class="o">.</span><span class="n">connect</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_update_camera_depth</span><span class="p">)</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">layers</span><span class="o">.</span><span class="n">events</span><span class="o">.</span><span class="n">removed</span><span class="o">.</span><span class="n">connect</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_update_camera_depth</span><span class="p">)</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">dims</span><span class="o">.</span><span class="n">events</span><span class="o">.</span><span class="n">ndisplay</span><span class="o">.</span><span class="n">connect</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_update_camera_depth</span><span class="p">)</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">layers</span><span class="o">.</span><span class="n">events</span><span class="o">.</span><span class="n">inserted</span><span class="o">.</span><span class="n">connect</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_update_welcome_screen</span><span class="p">)</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">layers</span><span class="o">.</span><span class="n">events</span><span class="o">.</span><span class="n">removed</span><span class="o">.</span><span class="n">connect</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_update_welcome_screen</span><span class="p">)</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">layers</span><span class="o">.</span><span class="n">selection</span><span class="o">.</span><span class="n">events</span><span class="o">.</span><span class="n">active</span><span class="o">.</span><span class="n">connect</span><span class="p">(</span>
@@ -1549,51 +1546,6 @@ window.runMermaid = runMermaid;</script>
             <span class="p">)</span>
             <span class="k">return</span>
         <span class="n">add_result</span><span class="p">(</span><span class="n">future</span><span class="o">.</span><span class="n">result</span><span class="p">(),</span> <span class="n">viewer</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="p">)</span>
-
-    <span class="k">def</span><span class="w"> </span><span class="nf">_update_camera_depth</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">"""When the layer extents change, update the camera depth.</span>
-
-<span class="sd">        The camera depth is the difference between the near clipping plane</span>
-<span class="sd">        and the far clipping plane in a scene. If they are set too high</span>
-<span class="sd">        relative to the actual depth of a scene, precision issues can arise</span>
-<span class="sd">        in the depth of objects in the scene, with objects at the back</span>
-<span class="sd">        seeming to pop to the front.</span>
-
-<span class="sd">        See: https://github.com/napari/napari/issues/2138</span>
-<span class="sd">        """</span>
-        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">dims</span><span class="o">.</span><span class="n">ndisplay</span> <span class="o">==</span> <span class="mi">2</span><span class="p">:</span>
-            <span class="c1"># don't bother updating 3D camera if we're not using it</span>
-            <span class="k">return</span>
-        <span class="c1"># otherwise, set depth to diameter of displayed dimensions</span>
-        <span class="n">extent</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">layers</span><span class="o">.</span><span class="n">extent</span>
-        <span class="c1"># we add a step because the difference is *right* at the point</span>
-        <span class="c1"># coordinates, not accounting for voxel size:</span>
-        <span class="c1"># &gt;&gt;&gt; viewer.add_image(np.random.random((2, 3, 4, 5)))</span>
-        <span class="c1"># &gt;&gt;&gt; viewer.layers.extent</span>
-        <span class="c1"># Extent(</span>
-        <span class="c1">#     data=None,</span>
-        <span class="c1">#     world=array([[0., 0., 0., 0.],</span>
-        <span class="c1">#                  [1., 2., 3., 4.]]),</span>
-        <span class="c1">#     step=array([1., 1., 1., 1.]),</span>
-        <span class="c1"># )</span>
-        <span class="n">extent_all</span> <span class="o">=</span> <span class="n">extent</span><span class="o">.</span><span class="n">world</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">extent</span><span class="o">.</span><span class="n">world</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="n">extent</span><span class="o">.</span><span class="n">step</span>
-        <span class="n">extent_displayed</span> <span class="o">=</span> <span class="n">extent_all</span><span class="p">[</span><span class="nb">list</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">viewer</span><span class="o">.</span><span class="n">dims</span><span class="o">.</span><span class="n">displayed</span><span class="p">)]</span>
-        <span class="n">diameter</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linalg</span><span class="o">.</span><span class="n">norm</span><span class="p">(</span><span class="n">extent_displayed</span><span class="p">)</span>
-        <span class="c1"># Use 128x the diameter to avoid aggressive near- and far-plane</span>
-        <span class="c1"># clipping in perspective projection, while still preserving enough</span>
-        <span class="c1"># bit depth in the depth buffer to avoid artifacts. See discussion at:</span>
-        <span class="c1"># https://github.com/napari/napari/pull/7529#issuecomment-2594203871</span>
-        <span class="c1">#</span>
-        <span class="c1"># If depth_value becomes too large, the projection matrix entry</span>
-        <span class="c1"># M[2,2] = -(f+n)/(f-n) rounds to exactly -1.0 in float32</span>
-        <span class="c1"># (vispy builds the frustum in float32), making the far-plane</span>
-        <span class="c1"># inverse singular and breaking volume raycasting (renders black).</span>
-        <span class="c1"># Vispy sets far/near = depth_value * 10, so we cap at</span>
-        <span class="c1"># depth_value &lt; 2 / (10 * float32_eps). See</span>
-        <span class="c1"># https://github.com/vispy/vispy/blob/0a6da357/vispy/scene/cameras/perspective.py#L322</span>
-        <span class="n">max_depth</span> <span class="o">=</span> <span class="mf">2.0</span> <span class="o">/</span> <span class="p">(</span><span class="mf">10.0</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">finfo</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">float32</span><span class="p">)</span><span class="o">.</span><span class="n">eps</span><span class="p">)</span>
-        <span class="k">for</span> <span class="n">camera</span> <span class="ow">in</span> <span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">canvas</span><span class="o">.</span><span class="n">camera</span><span class="p">]</span> <span class="o">+</span> <span class="bp">self</span><span class="o">.</span><span class="n">canvas</span><span class="o">.</span><span class="n">grid_cameras</span><span class="p">:</span>
-            <span class="n">camera</span><span class="o">.</span><span class="n">_3D_camera</span><span class="o">.</span><span class="n">depth_value</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="mi">128</span> <span class="o">*</span> <span class="n">diameter</span><span class="p">,</span> <span class="n">max_depth</span><span class="p">)</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_add_layer</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">layer</span><span class="p">:</span> <span class="n">Layer</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
 <span class="w">        </span><span class="sd">"""When a layer is added, set its parent and order.</span>

@@ -4,7 +4,7 @@
 
 Each section shows the highlights from recent releases. Click on the version links to view the complete release notes.
 
-*Last updated: December 27, 2026*
+*Last updated: December 28, 2026*
 
 
 ## Recent Releases (Last 3 Months)
@@ -98,6 +98,11 @@ Some plugin dock widgets are wider than they are tall, fitting poorly on the rig
 
 ````
 
+
+
+
+## Releases from 3-6 Months Ago
+
 ````{dropdown} napari 0.9.2 (September 2026)
 :open:
 
@@ -119,11 +124,6 @@ The napari team has been working hard to improve our release process, and based 
 [View full release notes →](release_0_9_2)
 
 ````
-
-
-
-
-## Releases from 3-6 Months Ago
 
 ````{dropdown} napari 0.9.0 (August 2026)
 :open:
